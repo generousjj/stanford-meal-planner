@@ -1,7 +1,7 @@
 # Refreshes menus every morning and publishes site/ to GitHub Pages. If any step fails, the last good site stays up.
 name: Update site
 on:
-  push: { branches: [main] }
+  push: { branches: [main], paths-ignore: ["cronometer-connector/**"] }
   schedule: [{ cron: "23 11 * * *" }]   # about 3:23 or 4:23 am in California
   workflow_dispatch:
 permissions: { contents: write, pages: write, id-token: write }

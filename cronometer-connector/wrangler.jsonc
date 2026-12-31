@@ -1,0 +1,9 @@
+{
+  "name": "cronometer-connector",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "kv_namespaces": [{ "binding": "OAUTH_KV" }],   // no id: created on the first deploy
+  "keep_vars": true,
+  "observability": { "enabled": true }
+}
