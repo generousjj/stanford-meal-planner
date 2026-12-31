@@ -1,0 +1,46 @@
+# Refreshes menus every morning and publishes site/ to GitHub Pages. If any step fails, the last good site stays up.
+name: Update site
+on:
+  push: { branches: [main] }
+  schedule: [{ cron: "23 11 * * *" }]   # about 3:23 or 4:23 am in California
+  workflow_dispatch:
+permissions: { contents: write, pages: write, id-token: write }
+concurrency: { group: site, cancel-in-progress: false }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v7
+        with: { node-version: "22" }
+      - name: Get the next 7 days of menus (one request per second)
+        if: github.event_name != 'push'
+        run: |
+          python3 ingest.py --refresh
+          find data/menus -name '*.json' | sort | head -n -10 | xargs -r rm
+      - run: python3 build.py --check-hours
+      - name: Full tests
+        if: github.event_name == 'push'
+        run: node --test test.mjs
+      - name: Diet and closure tests
+        if: github.event_name != 'push'
+        run: node --test --test-name-pattern="diet setting|closed days" test.mjs
+      - name: Save the refreshed menus
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/menus site/data.json
+          git diff --cached --quiet || (git commit -qm "Refresh menus" && git push)
+      - uses: actions/upload-pages-artifact@v5
+        with: { path: site }
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment: { name: github-pages, url: "${{ steps.pages.outputs.page_url }}" }
+    steps:
+      - id: pages
+        uses: actions/deploy-pages@v5

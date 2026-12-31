@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Plateful: what to eat at Stanford dining halls</title>
+<meta name="description" content="Pick a day and get full plates from today's Stanford dining hall menus, matched to your diet, targets and schedule. Free, no account, unofficial.">
+<meta name="theme-color" content="#f47b45">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="band tray">
+  <div class="in">
+    <div class="top"><span class="brand">Plateful</span><button id="openset" class="solid">Diet, targets and schedule</button></div>
+    <h1 id="title">Finding today's menus…</h1>
+    <nav id="days" class="days" aria-label="Day"></nav>
+    <p id="note" class="note" hidden></p>
+    <div id="meals" class="meals" aria-live="polite"></div>
+    <noscript>Plateful needs JavaScript to build your plan.</noscript>
+  </div>
+</header>
+<main>
+  <section class="band"><div class="in two">
+    <div><h2>Your day</h2><div id="nums" class="nums"></div><div id="snack"></div></div>
+    <div><h2>Vitamins and minerals</h2><div id="bars"></div><p class="sm soft">Share of standard adult daily needs. One low day isn't a problem.</p></div>
+  </div></section>
+  <section class="band tint"><div class="in">
+    <h2>Full menus</h2>
+    <div class="row"><label>Hall <select id="bhall"></select></label><label>Meal <select id="bmeal"></select></label></div>
+    <p id="bhours" class="soft"></p><ul id="blist" class="blist"></ul>
+  </div></section>
+  <section class="band"><div class="in two">
+    <div><h2>How far to trust this</h2>
+      <p>Stanford's menu site lists ingredients and allergens, but no calories or serving sizes. Every number here is an estimate built from USDA foods, and the ± range is our best guess.</p>
+      <p>Dishes nobody can estimate from a name, like Soup of the Day, are never recommended. You can still see them in the full menus.</p></div>
+    <div><h2>If you have an allergy</h2>
+      <p>Filters use what Stanford declares, and recipes change without notice. Anything without clear allergen information is hidden when you filter. <b>Always check the label at the hall and ask staff.</b></p>
+      <p>Plateful gives general information, not medical advice. If food or numbers are causing you stress, turn numbers off in settings, or talk with <a href="https://vaden.stanford.edu">Vaden Health Services</a>.</p></div>
+  </div></section>
+</main>
+<footer class="band tray"><div class="in sm">
+  <p><b>Unofficial student project.</b> Not affiliated with or endorsed by Stanford University. Menus from <a href="https://rdeapps.stanford.edu/dininghallmenu/">Stanford R&amp;DE</a>, nutrition from <a href="https://fdc.nal.usda.gov">USDA FoodData Central</a>. <span id="fresh"></span></p>
+  <p>No account and no tracking. Your settings stay in this browser.</p>
+</div></footer>
+
+<dialog id="set" aria-labelledby="seth"><form method="dialog">
+  <div class="dhead"><h2 id="seth">Settings</h2><button class="solid" value="close">Done</button></div>
+  <fieldset><legend>Diet</legend>
+    <div class="chips" id="diet"></div>
+    <h3>Don't show</h3><div class="chips" id="avoid"></div>
+    <h3>Allergens to avoid</h3><div class="chips" id="allergens"></div>
+    <p class="sm soft">Dishes that might contain something you avoid are hidden too. Halal shows dishes labelled halal, plus meat-free dishes without listed alcohol.</p></fieldset>
+  <fieldset><legend>What you like</legend>
+    <h3>Main dishes</h3><div class="chips" id="prefer"></div>
+    <h3>Favorite halls</h3><div class="chips" id="favorites"></div></fieldset>
+  <fieldset><legend>Daily targets</legend>
+    <div class="row"><label>Calories <input id="kcal" type="number" inputmode="numeric" min="1500" max="5000" step="50"></label><label>Protein, g <input id="protein" type="number" inputmode="numeric" min="40" max="300" step="5"></label><label>Fiber, g <input id="fiber" type="number" inputmode="numeric" min="15" max="70"></label></div>
+    <details><summary>Suggest targets for me</summary>
+      <div class="row"><label>Age <input id="age" type="number" inputmode="numeric" min="16" max="90"></label><label>Height, inches <input id="ht" type="number" inputmode="numeric" min="50" max="84"></label><label>Weight, lb <input id="wt" type="number" inputmode="numeric" min="80" max="450"></label>
+      <label>Formula <select id="sex"><option value="-78">Average</option><option value="5">Male</option><option value="-161">Female</option></select></label>
+      <label>Activity <select id="act"><option value="1.4">Mostly sitting</option><option value="1.55" selected>Active on campus</option><option value="1.75">Training most days</option></select></label>
+      <label>Aim <select id="aim"><option value="1">Stay about the same</option><option value="0.87">Lose slowly</option><option value="1.1">Gain slowly</option></select></label></div>
+      <button type="button" id="suggest" class="solid">Fill in targets</button> <span id="sugout" class="sm" role="status"></span>
+      <p class="sm soft">These details are used once and not saved.</p></details>
+    <label class="check"><input type="checkbox" id="hide"> Hide calories and numbers</label></fieldset>
+  <fieldset><legend>Your day</legend>
+    <h3>Meals to plan</h3><div class="chips" id="mealset"></div>
+    <h3>Starting point</h3><div class="row"><label>Closest hall to you <select id="from"></select></label><button type="button" id="loc" class="line">Use my location</button></div><p id="locout" class="sm" role="status"></p>
+    <div class="chips" id="travel"></div>
+    <h3>Classes and other busy times</h3><ul id="busy" class="busy"></ul>
+    <div class="chips" id="bdays"></div>
+    <div class="row"><label>From <input type="time" id="bs" value="11:30"></label><label>To <input type="time" id="be" value="12:50"></label><button type="button" id="addbusy" class="line">Add busy time</button></div><p id="busyout" class="sm" role="status"></p></fieldset>
+  <button type="button" id="reset" class="line">Reset everything</button>
+</form></dialog>
+
+<dialog id="log" aria-labelledby="logh"><form method="dialog">
+  <div class="dhead"><h2 id="logh">What did you eat?</h2><button class="solid" id="savelog" value="save">Save</button></div>
+  <p class="soft">Add servings of anything you had. The rest of your day adjusts.</p>
+  <label>Hall <select id="lhall"></select></label><ul id="llist" class="blist"></ul>
+</form></dialog>
+<script type="module" src="app.js"></script>
+</body></html>

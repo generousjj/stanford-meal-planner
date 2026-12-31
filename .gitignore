@@ -1,0 +1,6 @@
+profile.json
+calendar.json
+consumed*.json
+history.json
+.env
+__pycache__/

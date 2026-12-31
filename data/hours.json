@@ -1,0 +1,255 @@
+{
+ "source": "https://rde.stanford.edu/dining-hospitality/dining-locations-hours",
+ "checked": "2026-12-31",
+ "note": "The page still says 'Fall Hours'. Re-check when Stanford posts winter hours. Weekend brunch is filed as Lunch on the menu site.",
+ "service": [
+  [
+   "2027-01-02",
+   "2027-03-19",
+   "Winter quarter"
+  ],
+  [
+   "2027-03-27",
+   "2027-06-09",
+   "Spring quarter"
+  ]
+ ],
+ "first_meal": {
+  "Arrillaga": "2027-01-02 Lunch",
+  "Lakeside": "2027-01-02 Lunch",
+  "Wilbur": "2027-01-02 Lunch",
+  "Stern": "2027-01-02 Lunch",
+  "FlorenceMoore": "2027-01-02 Lunch",
+  "Ricker": "2027-01-02 Lunch",
+  "GerhardCasper": "2027-01-04 Lunch",
+  "Branner": "2027-01-04 Lunch"
+ },
+ "closures": [],
+ "halls": {
+  "Arrillaga": {
+   "name": "Arrillaga",
+   "at": [
+    37.42542,
+    -122.16411
+   ],
+   "weekday": {
+    "Breakfast": [
+     "07:30",
+     "10:00"
+    ],
+    "Lunch": [
+     "11:00",
+     "15:00"
+    ],
+    "Dinner": [
+     "17:00",
+     "20:30"
+    ]
+   },
+   "weekend": {
+    "Lunch": [
+     "09:30",
+     "13:30"
+    ],
+    "Dinner": [
+     "17:00",
+     "20:00"
+    ]
+   },
+   "late": "Arrillaga Nights, Tue-Sat 9 pm-2 am, from Jan 5 (Meal Plan Dollars, not a swipe)"
+  },
+  "Lakeside": {
+   "name": "Lakeside",
+   "at": [
+    37.42476,
+    -122.17646
+   ],
+   "weekday": {
+    "Breakfast": [
+     "07:30",
+     "10:00"
+    ],
+    "Lunch": [
+     "11:00",
+     "14:00"
+    ],
+    "Dinner": [
+     "17:00",
+     "20:30"
+    ]
+   },
+   "weekend": {
+    "Lunch": [
+     "09:30",
+     "13:30"
+    ],
+    "Dinner": [
+     "17:00",
+     "20:00"
+    ]
+   },
+   "late": "Late Night at Lakeside, Sun-Thu 9:30 pm-2 am, from Jan 4 (Meal Plan Dollars, not a swipe)"
+  },
+  "Wilbur": {
+   "name": "Wilbur",
+   "at": [
+    37.42396,
+    -122.16316
+   ],
+   "weekday": {
+    "Breakfast": [
+     "07:30",
+     "09:00"
+    ],
+    "Lunch": [
+     "11:00",
+     "13:30"
+    ],
+    "Dinner": [
+     "17:00",
+     "20:00"
+    ]
+   },
+   "weekend": {
+    "Lunch": [
+     "10:30",
+     "13:30"
+    ],
+    "Dinner": [
+     "17:00",
+     "20:00"
+    ]
+   }
+  },
+  "Stern": {
+   "name": "Stern",
+   "at": [
+    37.42432,
+    -122.16563
+   ],
+   "weekday": {
+    "Breakfast": [
+     "07:30",
+     "09:00"
+    ],
+    "Lunch": [
+     "11:00",
+     "13:30"
+    ],
+    "Dinner": [
+     "17:00",
+     "20:00"
+    ]
+   },
+   "weekend": {
+    "Lunch": [
+     "10:30",
+     "13:30"
+    ],
+    "Dinner": [
+     "17:00",
+     "20:00"
+    ]
+   }
+  },
+  "FlorenceMoore": {
+   "name": "Florence Moore",
+   "at": [
+    37.42201,
+    -122.1718
+   ],
+   "weekday": {
+    "Breakfast": [
+     "07:30",
+     "09:00"
+    ],
+    "Lunch": [
+     "11:00",
+     "13:30"
+    ],
+    "Dinner": [
+     "17:00",
+     "20:00"
+    ]
+   },
+   "weekend": {
+    "Lunch": [
+     "10:30",
+     "13:30"
+    ],
+    "Dinner": [
+     "17:00",
+     "20:00"
+    ]
+   }
+  },
+  "Ricker": {
+   "name": "Ricker",
+   "at": [
+    37.42551,
+    -122.18048
+   ],
+   "weekday": {
+    "Breakfast": [
+     "07:30",
+     "09:00"
+    ],
+    "Lunch": [
+     "11:00",
+     "13:30"
+    ],
+    "Dinner": [
+     "17:00",
+     "20:00"
+    ]
+   },
+   "weekend": {
+    "Lunch": [
+     "10:30",
+     "13:30"
+    ],
+    "Dinner": [
+     "17:00",
+     "20:00"
+    ]
+   }
+  },
+  "GerhardCasper": {
+   "name": "Gerhard Casper",
+   "at": [
+    37.42643,
+    -122.15793
+   ],
+   "weekday": {
+    "Lunch": [
+     "11:00",
+     "13:30"
+    ],
+    "Dinner": [
+     "17:00",
+     "20:00"
+    ]
+   },
+   "weekend": {}
+  },
+  "Branner": {
+   "name": "Branner",
+   "at": [
+    37.42552,
+    -122.16287
+   ],
+   "weekday": {
+    "Lunch": [
+     "11:00",
+     "13:30"
+    ],
+    "Dinner": [
+     "17:00",
+     "19:00"
+    ]
+   },
+   "weekend": {}
+  }
+ },
+ "fingerprint": "fd3e0f4fa09fbdfd"
+}

@@ -1,0 +1,3131 @@
+{
+ "date": "2027-01-04",
+ "source": "https://rdeapps.stanford.edu/dininghallmenu/Menu.aspx",
+ "menus": {
+  "Arrillaga": {
+   "Breakfast": [
+    {
+     "name": "Steel Cut Oatmeal",
+     "ingredients": "steel cut oats",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Chef's Choice Overnight Oats",
+     "ingredients": "",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Scrambled Eggs",
+     "ingredients": "eggs , canola/olive oil blend, salt",
+     "allergens": "EGG",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Hard Boiled Eggs",
+     "ingredients": "eggs",
+     "allergens": "EGG",
+     "tags": [
+      "gluten-free",
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Chilaquiles with Roasted Tomato Salsa",
+     "ingredients": "flour tortilla ( wheat ), eggs , onion, cilantro, cojita cheese ( milk ), sour cream ( milk ), roasted tomato salsa (tomatoes, chipotle peppers, adobo sauce, garlic, canola/olive oil blend, salt), radish, garlic, canola/olive oil blend, salt",
+     "allergens": "EGG, MILK, SOY, WHEAT",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Double Smoked Bacon",
+     "ingredients": "bacon, salt, sugar, sodium phosphate, sodium erythorbate, sodium nitrite",
+     "allergens": "",
+     "tags": [
+      "gluten-free"
+     ]
+    },
+    {
+     "name": "Hash Brown Patty",
+     "ingredients": "potatoes, oil (canola oil, corn oil, cottonseed oil, palm oil, soybean oil, or sunflower oil), salt, onion powder, natural flavor, dextrose, disodium dihydrogen pyrophosphate",
+     "allergens": "SOY",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Tasty Tofu Scramble",
+     "ingredients": "tofu ( soy ), seasonal vegetables, canola/olive oil blend, salt, pepper, turmeric, garlic",
+     "allergens": "SOY",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Buttermilk Pancakes",
+     "ingredients": "wheat flour, malted barley flour, enzymes, ascorbic acid, sugar, soy flour, sodium bicarbonate, sodium aluminum phosphate, aluminum sulfate, monocalcium phosphate, canola or soybean oil, dextrose, salt, buttermilk ( milk ), mono-diglycerides, soy lecithin, eggs",
+     "allergens": "EGG, MILK, SOY, WHEAT",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Waffles",
+     "ingredients": "enriched wheat flour, sugar, soybean oil, leavings, buckwheat flour, buttermilk ( milk ), natural flavors, artificial flavors, wheat bran, rice flour, yellow corn flour, whole oat flour, whey ( milk ), whole egg , salt, dextrose, wheat starch, natural flavors, artificial flavor, malted barley flour, lactic acid",
+     "allergens": "EGG, MILK, SOY, WHEAT",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Gluten-Free Waffles",
+     "ingredients": "white rice flour, degerminated corn flour, cane sugar, soy flour, baking powder, canola oil, salt, natural flavor, xanthan gum",
+     "allergens": "SOY",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Seasonal Fruit",
+     "ingredients": "seasonal fresh fruit",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Assorted Allergy-Friendly Items",
+     "ingredients": "sliced bread, alternative milk , vegan yogurt, chia seed puddings, overnight oats, seed bars, granola, and/or condiments) Free from the top food allergens. Please refer to packaging for ingredient information",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    }
+   ],
+   "Lunch": [
+    {
+     "name": "Baked Salmon",
+     "ingredients": "salmon ( fish ), lemon juice, sea salt",
+     "allergens": "FISH",
+     "tags": [
+      "gluten-free"
+     ]
+    },
+    {
+     "name": "Herb-Marinated Lemon Tofu",
+     "ingredients": "lemon herb tofu (tofu [ soy ], lemon juice, canola/olive oil, garlic, oregano, rosemary, thyme, parsley, salt, pepper), squash, zucchini",
+     "allergens": "SOY",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Seasonal Steamed Vegetables",
+     "ingredients": "seasonal vegetables, salt",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Seasonal Vegetable Board",
+     "ingredients": "seasonal roasted vegetables with olive/canola oil blend, salt, pepper",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Honey-Kissed Asparagus",
+     "ingredients": "asparagus, white miso ( soy ), garlic, olive/canola oil blend, honey, salt, black pepper",
+     "allergens": "SOY",
+     "tags": [
+      "gluten-free",
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Lemon Herb Rice Pilaf",
+     "ingredients": "long grain rice, vegetable soup base, onions, celery, garlic, lemon zest, fresh lemon juice, parsley, green onions, thyme, oregano, bay leaf, olive/canola oil blend, butter ( milk ), black pepper, salt",
+     "allergens": "MILK",
+     "tags": [
+      "gluten-free",
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Linguine Aglio e Olio",
+     "ingredients": "linguine pasta ( wheat ), garlic, olive/canola oil blend, parsley, red pepper flakes, salt, black pepper",
+     "allergens": "WHEAT",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Lemon Beurre Blanc",
+     "ingredients": "[ NON-HALAL ] lemon juice, dry white wine (alcohol), shallots, heavy cream, butter ( milk ), salt",
+     "allergens": "MILK",
+     "tags": [
+      "gluten-free",
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Burger Bar",
+     "ingredients": "",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Grilled Chicken",
+     "ingredients": "[ HALAL ] chicken, canola/olive oil blend, salt, pepper",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Grilled Vegan/Vegetarian",
+     "ingredients": "chef's choice grilled vegan OR vegetarian option",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Handmade Pizza",
+     "ingredients": "wheat flour, yeast, sugar, olive oil, mozzarella cheese ( milk ), marinara sauce",
+     "allergens": "MILK, WHEAT",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Panini Station",
+     "ingredients": "(assorted) breads ( egg , soy , wheat ), cheeses ( milk ), deli meats, lettuce, tomatoes, and onions",
+     "allergens": "EGG, MILK, SOY, WHEAT",
+     "tags": []
+    },
+    {
+     "name": "Soup of the Day",
+     "ingredients": "chef's choice soup of the day",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Assorted Bread",
+     "ingredients": "",
+     "allergens": "SESAME, SOY, WHEAT",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Composed Salad",
+     "ingredients": "chef's choice composed salad",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Performance Bar",
+     "ingredients": "Seasonal Assortment of Fresh Vegetables, Salads, Beans, Whole Grains, Hard Boiled Eggs , Baked Chicken, Tofu, Hummus, Spinach",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Craveable Grains",
+     "ingredients": "** No Alliums: this includes garlic, onion, shallots, leeks, chives, scallions/ green onions, and any similar wild varieties, such as ramps. ** No Root vegetables/Tubers: this includes potatoes of any variety, beets, carrots, radishes, turnips, ginger, and fresh turmeric root. ** No Mushrooms/Fungi of any kind.",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Flavor Forward Legumes",
+     "ingredients": "** No Alliums: this includes garlic, onion, shallots, leeks, chives, scallions/ green onions, and any similar wild varieties, such as ramps. ** No Root vegetables/Tubers: this includes potatoes of any variety, beets, carrots, radishes, turnips, ginger, and fresh turmeric root. ** No Mushrooms/Fungi of any kind.",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Pasta Alfredo",
+     "ingredients": "pasta ( wheat ), white sauce (cream, butter, milk powder, flour [ wheat ], garlic, nutmeg, onion powder, white pepper, salt), mozzarella & parmesan cheese ( milk )",
+     "allergens": "MILK, WHEAT",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Pasta Marinara",
+     "ingredients": "pasta ( wheat ), marinara sauce ( soy ), canola/olive oil blend",
+     "allergens": "SOY, WHEAT",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Penne Pasta (Gluten-Free)",
+     "ingredients": "brown rice, rice bran, water",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    }
+   ],
+   "Dinner": [
+    {
+     "name": "Grilled Tri Tip",
+     "ingredients": "beef, canola/olive oil blend, salt, pepper",
+     "allergens": "",
+     "tags": [
+      "gluten-free"
+     ]
+    },
+    {
+     "name": "Charred Blackened Tofu Steak",
+     "ingredients": "tofu ( soy ), oat milk , canola/olive oil blend, blackened seasoning (salt, chili pepper, paprika, garlic, red pepper), chicken flavor seasoning (garlic, salt, onion, spices, orange peel, paprika, bell peppers), onion, garlic, flour ( wheat ), cajun seasoning (garlic, black pepper, cayenne pepper, oregano, chili pepper, sea salt), nutritional yeast, vegetable soup base (contains carrots, celery, mushroom)",
+     "allergens": "SOY, WHEAT",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Seasonal Steamed Vegetables",
+     "ingredients": "seasonal vegetables, salt",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Seasonal Vegetable Board",
+     "ingredients": "seasonal roasted vegetables with olive/canola oil blend, salt, pepper",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Charred Broccolini",
+     "ingredients": "broccolini, lemon juice, lemon zest, garlic, olive/canola oil blend, salt, pepper",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Roasted Garlic Herb Potatoes",
+     "ingredients": "potatoes, garlic, fresh herbs, olive/canola oil blend, salt, and pepper",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Wild Rice Pilaf with Cranberries",
+     "ingredients": "brown rice, wild rice, cranberries, onions, carrot, vegetable soup base, apple cider vinegar, shallots, white wine vinegar, salt",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Caramelized Cipollini Onions",
+     "ingredients": "Cipollini onions, vegetable base, olive/canola oil blend, brown sugar, balsamic vinegar, fresh thyme, garlic, parsley, salt, pepper",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Creamy Butter Chicken",
+     "ingredients": "[ HALAL ] chicken, unsalted butter ( milk ), curry sauce (onions, ginger, garlic, tomato puree, tomato sauce, tomato paste, ketchup, turmeric, garam masala, coriander seeds, curry powder, ground cumin, cumin seeds, chili powder, salt), cream ( milk ), coriander seeds, cinnamon, cardamom seeds, cloves, nutmeg, bay leaf, pepper",
+     "allergens": "MILK",
+     "tags": []
+    },
+    {
+     "name": "Butter Vegetables",
+     "ingredients": "seasonal vegetables, butter sauce (coriander seed, garlic, sour cream, cumin seed, salt, chili powder, ginger, garam masala, plain greek yogurt, turmeric, canola/olive oil blend) salt, pepper",
+     "allergens": "MILK",
+     "tags": [
+      "gluten-free",
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Warm Naan",
+     "ingredients": "wheat flour, water, canola oil, cane sugar, wheat gluten, cultured wheat , salt, baking soda, yeast, enzymes",
+     "allergens": "WHEAT",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Burger Bar",
+     "ingredients": "",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Grilled Chicken",
+     "ingredients": "[ HALAL ] chicken, canola/olive oil blend, salt, pepper",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Grilled Vegan/Vegetarian",
+     "ingredients": "chef's choice grilled vegan OR vegetarian option",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Panini Station",
+     "ingredients": "(assorted) breads ( egg , soy , wheat ), cheeses ( milk ), deli meats, lettuce, tomatoes, and onions",
+     "allergens": "EGG, MILK, SOY, WHEAT",
+     "tags": []
+    },
+    {
+     "name": "Soup of the Day",
+     "ingredients": "chef's choice soup of the day",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Assorted Bread",
+     "ingredients": "",
+     "allergens": "SESAME, SOY, WHEAT",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Composed Salad",
+     "ingredients": "chef's choice composed salad",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Performance Bar",
+     "ingredients": "Seasonal Assortment of Fresh Vegetables, Salads, Beans, Whole Grains, Hard Boiled Eggs , Baked Chicken, Tofu, Hummus, Spinach",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Craveable Grains",
+     "ingredients": "** No Alliums: this includes garlic, onion, shallots, leeks, chives, scallions/ green onions, and any similar wild varieties, such as ramps. ** No Root vegetables/Tubers: this includes potatoes of any variety, beets, carrots, radishes, turnips, ginger, and fresh turmeric root. ** No Mushrooms/Fungi of any kind.",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Flavor Forward Legumes",
+     "ingredients": "** No Alliums: this includes garlic, onion, shallots, leeks, chives, scallions/ green onions, and any similar wild varieties, such as ramps. ** No Root vegetables/Tubers: this includes potatoes of any variety, beets, carrots, radishes, turnips, ginger, and fresh turmeric root. ** No Mushrooms/Fungi of any kind.",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Pasta Pesto",
+     "ingredients": "pasta ( wheat ), pesto sauce (basil, canola oil, parmesan cheese [ milk ], extra virgin olive oil, garlic, lemon juice concentrate, natural flavor, ascorbic acid, xanthan gum, soy lecithin, chamomile extract, rosemary extract, salt)",
+     "allergens": "MILK, SOY, WHEAT",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Pasta Marinara",
+     "ingredients": "pasta ( wheat ), marinara sauce ( soy ), canola/olive oil blend",
+     "allergens": "SOY, WHEAT",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Penne Pasta (Gluten-Free)",
+     "ingredients": "brown rice, rice bran, water",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    }
+   ]
+  },
+  "Branner": {
+   "Breakfast": [],
+   "Lunch": [
+    {
+     "name": "Greek Lemon Chicken & Potatoes",
+     "ingredients": "chicken, potatoes, oil, lemon, garlic, oregano, thyme, honey, Dijon mustard, salt, pepper",
+     "allergens": "",
+     "tags": [
+      "gluten-free"
+     ]
+    },
+    {
+     "name": "Rosemary Garlic White Bean Stew",
+     "ingredients": "white beans, stewed tomatoes, onions, carrots, celery, garlic, vegetable base, rosemary, bay leaf, crushed red pepper flakes, oil, salt, and pepper",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Lemon Rice (FloMo)",
+     "ingredients": "rice, lemon juice, lemon zest, salt",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Seasonal Roasted Vegetables",
+     "ingredients": "seasonal vegetables, oil blend, salt, pepper",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Seasonal Steamed Vegetables",
+     "ingredients": "seasonal vegetables, salt",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Allergen-Friendly Pasta Station",
+     "ingredients": "Gluten-Free Penne Pasta (brown rice, rice bran, water) Sauce of the Day: Marinara Sauce (tomatoes, tomato paste, oil, sugar, salt, onion, garlic, spices, citric acid, natural flavor) Pesto Sauce (olive oil, basil, spinach, kale, nutritional yeast, sunflower seeds) Alfredo Sauce (allergen free vegan butter, garbanzo flour, oatmilk, nutritional yeast, lemon juice, salt)",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Allergy Friendly Burger Bar",
+     "ingredients": "",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Allergen Friendly Pizza Station",
+     "ingredients": "Meat Pizza of the Day Vegetable Pizza of the Day",
+     "allergens": "COCONUT",
+     "tags": [
+      "gluten-free"
+     ]
+    },
+    {
+     "name": "Panini Station (Branner)",
+     "ingredients": "Gluten Free Bread Sliced Turkey Sliced Ham Roasted Vegetables (Eggplant, Squash, Bell Pepper) Sliced Daiya Cheese Guacamole Spread",
+     "allergens": "COCONUT",
+     "tags": []
+    },
+    {
+     "name": "Composed Salad",
+     "ingredients": "chef's choice composed salad",
+     "allergens": "",
+     "tags": []
+    }
+   ],
+   "Dinner": [
+    {
+     "name": "Vietnamese Grilled Pork",
+     "ingredients": "pork, vietnamese bbq rub (garlic powder, salt, pepper, chinese five spice powder, instant espresso), lemongrass ginger marinade ( soy -free sauce [canola/olive oil blend, cinnamon, molasses, star anise, chili pepper, five spice powder (cloves, pepper, fennel, cinnamon, anise), shiitake mushroom, garlic, ginger, mushroom seasoning], garlic, sugar, canola/olive oil blend, ginger, thai green chili, green onions, kaffir lime leaves, lemongrass, shallot)",
+     "allergens": "",
+     "tags": [
+      "gluten-free"
+     ]
+    },
+    {
+     "name": "Lemongrass Tofu & Mushrooms",
+     "ingredients": "prime roots tofu (mycoprotein, koji), mushrooms, cornstarch, lemongrass, onion, garlic, ginger, bell pepper, coconut liquid aminos, mushroom seasoning, lime juice",
+     "allergens": "",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Seasoned Rice Noodles with Veggies",
+     "ingredients": "vermicelli rice noodle, mushroom seasoning, ginger, onions, bell peppers, mushrooms, carrot, green onion, salt, cabbage, pea shoots, snap peas, black pepper, canola/olive oil blend, brown sugar, garlic, chili paste",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Corn Chowder & Beyond Jalapeno Flatbread",
+     "ingredients": "CORN CHOWDER: oil, onion, celery, garlic, potatoes, red bell pepper, corn, veg base, nutritional yeast, coconut milk , paprika, salt, pepper, chives FLATBREAD: Beyond sausage, allergen free butter, jalapeno, sweet potato flatbread",
+     "allergens": "",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Seasonal Roasted Vegetables",
+     "ingredients": "seasonal vegetables, oil blend, salt, pepper",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Seasonal Steamed Vegetables",
+     "ingredients": "seasonal vegetables, salt",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Allergen-Friendly Pasta Station",
+     "ingredients": "Gluten-Free Penne Pasta (brown rice, rice bran, water) Sauce of the Day: Marinara Sauce (tomatoes, tomato paste, oil, sugar, salt, onion, garlic, spices, citric acid, natural flavor) Pesto Sauce (olive oil, basil, spinach, kale, nutritional yeast, sunflower seeds) Alfredo Sauce (allergen free vegan butter, garbanzo flour, oatmilk, nutritional yeast, lemon juice, salt)",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Grilled Cheese & Tomato Basil Soup",
+     "ingredients": "Chef's Line gluten-free bread, Daiya sliced cheddar cheese, non allergen plant based butter Tomato, tomato paste, red onion, coconut milk , basil, veg base, salt",
+     "allergens": "COCONUT",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Panini Station (Branner)",
+     "ingredients": "Gluten Free Bread Sliced Turkey Sliced Ham Roasted Vegetables (Eggplant, Squash, Bell Pepper) Sliced Daiya Cheese Guacamole Spread",
+     "allergens": "COCONUT",
+     "tags": []
+    },
+    {
+     "name": "Composed Salad",
+     "ingredients": "chef's choice composed salad",
+     "allergens": "",
+     "tags": []
+    }
+   ]
+  },
+  "EVGR": {
+   "Breakfast": [],
+   "Lunch": [],
+   "Dinner": []
+  },
+  "FlorenceMoore": {
+   "Breakfast": [
+    {
+     "name": "Steel Cut Oatmeal",
+     "ingredients": "steel cut oats",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Chef's Choice Overnight Oats",
+     "ingredients": "",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Scrambled Eggs",
+     "ingredients": "eggs , canola/olive oil blend, salt",
+     "allergens": "EGG",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Hard Boiled Eggs",
+     "ingredients": "eggs",
+     "allergens": "EGG",
+     "tags": [
+      "gluten-free",
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Chilaquiles with Roasted Tomato Salsa",
+     "ingredients": "flour tortilla ( wheat ), eggs , onion, cilantro, cojita cheese ( milk ), sour cream ( milk ), roasted tomato salsa (tomatoes, chipotle peppers, adobo sauce, garlic, canola/olive oil blend, salt), radish, garlic, canola/olive oil blend, salt",
+     "allergens": "EGG, MILK, SOY, WHEAT",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Double Smoked Bacon",
+     "ingredients": "bacon, salt, sugar, sodium phosphate, sodium erythorbate, sodium nitrite",
+     "allergens": "",
+     "tags": [
+      "gluten-free"
+     ]
+    },
+    {
+     "name": "Hash Brown Patty",
+     "ingredients": "potatoes, oil (canola oil, corn oil, cottonseed oil, palm oil, soybean oil, or sunflower oil), salt, onion powder, natural flavor, dextrose, disodium dihydrogen pyrophosphate",
+     "allergens": "SOY",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Tasty Tofu Scramble",
+     "ingredients": "tofu ( soy ), seasonal vegetables, canola/olive oil blend, salt, pepper, turmeric, garlic",
+     "allergens": "SOY",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Buttermilk Pancakes",
+     "ingredients": "wheat flour, malted barley flour, enzymes, ascorbic acid, sugar, soy flour, sodium bicarbonate, sodium aluminum phosphate, aluminum sulfate, monocalcium phosphate, canola or soybean oil, dextrose, salt, buttermilk ( milk ), mono-diglycerides, soy lecithin, eggs",
+     "allergens": "EGG, MILK, SOY, WHEAT",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Waffles",
+     "ingredients": "enriched wheat flour, sugar, soybean oil, leavings, buckwheat flour, buttermilk ( milk ), natural flavors, artificial flavors, wheat bran, rice flour, yellow corn flour, whole oat flour, whey ( milk ), whole egg , salt, dextrose, wheat starch, natural flavors, artificial flavor, malted barley flour, lactic acid",
+     "allergens": "EGG, MILK, SOY, WHEAT",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Gluten-Free Waffles",
+     "ingredients": "white rice flour, degerminated corn flour, cane sugar, soy flour, baking powder, canola oil, salt, natural flavor, xanthan gum",
+     "allergens": "SOY",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Seasonal Fruit",
+     "ingredients": "seasonal fresh fruit",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Assorted Allergy-Friendly Items",
+     "ingredients": "sliced bread, alternative milk , vegan yogurt, chia seed puddings, overnight oats, seed bars, granola, and/or condiments) Free from the top food allergens. Please refer to packaging for ingredient information",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    }
+   ],
+   "Lunch": [
+    {
+     "name": "Baked Salmon",
+     "ingredients": "salmon ( fish ), lemon juice, sea salt",
+     "allergens": "FISH",
+     "tags": [
+      "gluten-free"
+     ]
+    },
+    {
+     "name": "Teriyaki Meatless \"Chicken\"",
+     "ingredients": "plant-forward \"chicken\", onion, green bell pepper, red bell pepper, mushroom, canola olive oil, corn starch, salt, pepper, mushroom powder, allergen friendly teriyaki sauce",
+     "allergens": "SOY",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Seasonal Steamed Vegetables",
+     "ingredients": "seasonal vegetables, salt",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Seasonal Vegetable Board",
+     "ingredients": "seasonal roasted vegetables with olive/canola oil blend, salt, pepper",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Honey-Kissed Asparagus",
+     "ingredients": "asparagus, white miso ( soy ), garlic, olive/canola oil blend, honey, salt, black pepper",
+     "allergens": "SOY",
+     "tags": [
+      "gluten-free",
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Garlic Fried Rice",
+     "ingredients": "jasmine rice, peas, carrots, celery, onion, garlic, tamari ( soy ), canola oil, olive oil, salt",
+     "allergens": "SOY",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Steamed Rice",
+     "ingredients": "white rice, salt",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Grilled Pineapple",
+     "ingredients": "pineapple, brown sugar, lime juice, ginger, cinnamon, olive/canola oil blend, salt, black pepper",
+     "allergens": "",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Burger Bar",
+     "ingredients": "",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Grilled Chicken",
+     "ingredients": "[ HALAL ] chicken, canola/olive oil blend, salt, pepper",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Grilled Vegan/Vegetarian",
+     "ingredients": "chef's choice grilled vegan OR vegetarian option",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Handmade Pizza",
+     "ingredients": "wheat flour, yeast, sugar, olive oil, mozzarella cheese ( milk ), marinara sauce",
+     "allergens": "MILK, WHEAT",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Panini Station",
+     "ingredients": "(assorted) breads ( egg , soy , wheat ), cheeses ( milk ), deli meats, lettuce, tomatoes, and onions",
+     "allergens": "EGG, MILK, SOY, WHEAT",
+     "tags": []
+    },
+    {
+     "name": "Soup of the Day",
+     "ingredients": "chef's choice soup of the day",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Assorted Bread",
+     "ingredients": "",
+     "allergens": "SESAME, SOY, WHEAT",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Composed Salad",
+     "ingredients": "chef's choice composed salad",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Performance Bar",
+     "ingredients": "Seasonal Assortment of Fresh Vegetables, Salads, Beans, Whole Grains, Hard Boiled Eggs , Baked Chicken, Tofu, Hummus, Spinach",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Craveable Grains",
+     "ingredients": "** No Alliums: this includes garlic, onion, shallots, leeks, chives, scallions/ green onions, and any similar wild varieties, such as ramps. ** No Root vegetables/Tubers: this includes potatoes of any variety, beets, carrots, radishes, turnips, ginger, and fresh turmeric root. ** No Mushrooms/Fungi of any kind.",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Flavor Forward Legumes",
+     "ingredients": "** No Alliums: this includes garlic, onion, shallots, leeks, chives, scallions/ green onions, and any similar wild varieties, such as ramps. ** No Root vegetables/Tubers: this includes potatoes of any variety, beets, carrots, radishes, turnips, ginger, and fresh turmeric root. ** No Mushrooms/Fungi of any kind.",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Pasta Alfredo",
+     "ingredients": "pasta ( wheat ), white sauce (cream, butter, milk powder, flour [ wheat ], garlic, nutmeg, onion powder, white pepper, salt), mozzarella & parmesan cheese ( milk )",
+     "allergens": "MILK, WHEAT",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Pasta Marinara",
+     "ingredients": "pasta ( wheat ), marinara sauce ( soy ), canola/olive oil blend",
+     "allergens": "SOY, WHEAT",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Penne Pasta (Gluten-Free)",
+     "ingredients": "brown rice, rice bran, water",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    }
+   ],
+   "Dinner": [
+    {
+     "name": "Grilled Tri Tip",
+     "ingredients": "beef, canola/olive oil blend, salt, pepper",
+     "allergens": "",
+     "tags": [
+      "gluten-free"
+     ]
+    },
+    {
+     "name": "Tofu Stir Fry",
+     "ingredients": "tofu, green beans, ginger root, sesame oil, black bean sauce, cilantro, garlic",
+     "allergens": "SESAME, SOY, WHEAT",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Seasonal Steamed Vegetables",
+     "ingredients": "seasonal vegetables, salt",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Seasonal Vegetable Board",
+     "ingredients": "seasonal roasted vegetables with olive/canola oil blend, salt, pepper",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Chinese Cabbage Stir Fry",
+     "ingredients": "chinese cabbage, sugar, mushroom seasoning, canola/olive oil blend, salt",
+     "allergens": "",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Steamed Rice",
+     "ingredients": "white rice, salt",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Hong Kong Noodles",
+     "ingredients": "hong kong noodles, cabbage, green onions, tamari, sesame oil, salt, sugar, sesame seeds",
+     "allergens": "EGG, SESAME, SOY, WHEAT",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Grilled Chicken",
+     "ingredients": "[ HALAL ] chicken, canola/olive oil blend, salt, pepper",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Grilled Vegan/Vegetarian",
+     "ingredients": "chef's choice grilled vegan OR vegetarian option",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Panini Station",
+     "ingredients": "(assorted) breads ( egg , soy , wheat ), cheeses ( milk ), deli meats, lettuce, tomatoes, and onions",
+     "allergens": "EGG, MILK, SOY, WHEAT",
+     "tags": []
+    },
+    {
+     "name": "Soup of the Day",
+     "ingredients": "chef's choice soup of the day",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Assorted Bread",
+     "ingredients": "",
+     "allergens": "SESAME, SOY, WHEAT",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Composed Salad",
+     "ingredients": "chef's choice composed salad",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Performance Bar",
+     "ingredients": "Seasonal Assortment of Fresh Vegetables, Salads, Beans, Whole Grains, Hard Boiled Eggs , Baked Chicken, Tofu, Hummus, Spinach",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Craveable Grains",
+     "ingredients": "** No Alliums: this includes garlic, onion, shallots, leeks, chives, scallions/ green onions, and any similar wild varieties, such as ramps. ** No Root vegetables/Tubers: this includes potatoes of any variety, beets, carrots, radishes, turnips, ginger, and fresh turmeric root. ** No Mushrooms/Fungi of any kind.",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Flavor Forward Legumes",
+     "ingredients": "** No Alliums: this includes garlic, onion, shallots, leeks, chives, scallions/ green onions, and any similar wild varieties, such as ramps. ** No Root vegetables/Tubers: this includes potatoes of any variety, beets, carrots, radishes, turnips, ginger, and fresh turmeric root. ** No Mushrooms/Fungi of any kind.",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Pasta Pesto",
+     "ingredients": "pasta ( wheat ), pesto sauce (basil, canola oil, parmesan cheese [ milk ], extra virgin olive oil, garlic, lemon juice concentrate, natural flavor, ascorbic acid, xanthan gum, soy lecithin, chamomile extract, rosemary extract, salt)",
+     "allergens": "MILK, SOY, WHEAT",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Pasta Marinara",
+     "ingredients": "pasta ( wheat ), marinara sauce ( soy ), canola/olive oil blend",
+     "allergens": "SOY, WHEAT",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Penne Pasta (Gluten-Free)",
+     "ingredients": "brown rice, rice bran, water",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    }
+   ]
+  },
+  "GerhardCasper": {
+   "Breakfast": [
+    {
+     "name": "Steel Cut Oatmeal",
+     "ingredients": "steel cut oats",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Chef's Choice Overnight Oats",
+     "ingredients": "",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Scrambled Eggs",
+     "ingredients": "eggs , canola/olive oil blend, salt",
+     "allergens": "EGG",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Hard Boiled Eggs",
+     "ingredients": "eggs",
+     "allergens": "EGG",
+     "tags": [
+      "gluten-free",
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Chilaquiles with Roasted Tomato Salsa",
+     "ingredients": "flour tortilla ( wheat ), eggs , onion, cilantro, cojita cheese ( milk ), sour cream ( milk ), roasted tomato salsa (tomatoes, chipotle peppers, adobo sauce, garlic, canola/olive oil blend, salt), radish, garlic, canola/olive oil blend, salt",
+     "allergens": "EGG, MILK, SOY, WHEAT",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Double Smoked Bacon",
+     "ingredients": "bacon, salt, sugar, sodium phosphate, sodium erythorbate, sodium nitrite",
+     "allergens": "",
+     "tags": [
+      "gluten-free"
+     ]
+    },
+    {
+     "name": "Hash Brown Patty",
+     "ingredients": "potatoes, oil (canola oil, corn oil, cottonseed oil, palm oil, soybean oil, or sunflower oil), salt, onion powder, natural flavor, dextrose, disodium dihydrogen pyrophosphate",
+     "allergens": "SOY",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Tasty Tofu Scramble",
+     "ingredients": "tofu ( soy ), seasonal vegetables, canola/olive oil blend, salt, pepper, turmeric, garlic",
+     "allergens": "SOY",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Buttermilk Pancakes",
+     "ingredients": "wheat flour, malted barley flour, enzymes, ascorbic acid, sugar, soy flour, sodium bicarbonate, sodium aluminum phosphate, aluminum sulfate, monocalcium phosphate, canola or soybean oil, dextrose, salt, buttermilk ( milk ), mono-diglycerides, soy lecithin, eggs",
+     "allergens": "EGG, MILK, SOY, WHEAT",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Waffles",
+     "ingredients": "enriched wheat flour, sugar, soybean oil, leavings, buckwheat flour, buttermilk ( milk ), natural flavors, artificial flavors, wheat bran, rice flour, yellow corn flour, whole oat flour, whey ( milk ), whole egg , salt, dextrose, wheat starch, natural flavors, artificial flavor, malted barley flour, lactic acid",
+     "allergens": "EGG, MILK, SOY, WHEAT",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Gluten-Free Waffles",
+     "ingredients": "white rice flour, degerminated corn flour, cane sugar, soy flour, baking powder, canola oil, salt, natural flavor, xanthan gum",
+     "allergens": "SOY",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Seasonal Fruit",
+     "ingredients": "seasonal fresh fruit",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Assorted Allergy-Friendly Items",
+     "ingredients": "sliced bread, alternative milk , vegan yogurt, chia seed puddings, overnight oats, seed bars, granola, and/or condiments) Free from the top food allergens. Please refer to packaging for ingredient information",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    }
+   ],
+   "Lunch": [
+    {
+     "name": "Hot Dog Bar",
+     "ingredients": "",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Veggie Hot Dog",
+     "ingredients": "vital wheat gluten, expeller pressed safflower oil, expeller pressed palm fruit oil, naturally flavored yeast extract, barley malt, tomato paste, apple cider vinegar, paprika, sea salt, onions, spices, whole wheat flour, garlic, natural liquid smoke, caraway, celery seed, ground mustardseed, paprika oleoresin color",
+     "allergens": "WHEAT",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Seasonal Vegetable Board",
+     "ingredients": "seasonal roasted vegetables with olive/canola oil blend, salt, pepper",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "French Fries",
+     "ingredients": "potatoes, canola oil, corn oil, cottonseed oil, palm oil, soybean oil, sunflower oil, modified food starch, rice flour, dextrin, dextrose, xanthan gum, sea salt, sugar, leavening, garlic powder, spices, natural flavors, onion powder",
+     "allergens": "SOY",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Breaded Onion Rings",
+     "ingredients": "sweet spanish onions, wheat flour, yellow corn flour, modified food starch, onion powder, soy flour, spice, dried whey ( milk ), salt, sugar, dextrose, yeast, natural flavor, leavening, guar gum",
+     "allergens": "MILK, SOY, WHEAT",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Tortilla Chips",
+     "ingredients": "white corn, lime water, vegetable oil (cottonseed or soy ), salt, corn germ, cellulose gum, fumaric acid, sorbic acid, propionic acid, phosphoric acid",
+     "allergens": "SOY",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Turkey Burger with Bun",
+     "ingredients": "turkey burger (white turkey, salt, spices, granulated garlic, onion powder, olive oil, natural flavorings, silicon dioxide), burger bun (whole wheat flour, wheat gluten, sugar, soybean oil, sea salt, wheat bran, yeast, calcium propionate, monoglycerides, datem, citric acid, grain vinegar, salt, calcium sulfate, potassium diodate, monocalcium phosphate, soy lecithin)",
+     "allergens": "SOY, WHEAT",
+     "tags": []
+    },
+    {
+     "name": "Grilled Chicken",
+     "ingredients": "[ HALAL ] chicken, canola/olive oil blend, salt, pepper",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Black Bean Burger",
+     "ingredients": "black beans, brown rice, onions, corn oil, canola oil, corn, soy flour, tomatoes, onion powder, wheat gluten, eggs , bulgur wheat , green chiles, calcium caseinate milk , cornstarch, spices, tomato powder, tomato juice, salt, garlic powder, natural flavor, soy sauce powder, jalapeno peppers, onion concentrate, gum arabic, carrot concentrate, citric acid, xanthan gum",
+     "allergens": "EGG, MILK, SOY, WHEAT",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Panini Station",
+     "ingredients": "(assorted) breads ( egg , soy , wheat ), cheeses ( milk ), deli meats, lettuce, tomatoes, and onions",
+     "allergens": "EGG, MILK, SOY, WHEAT",
+     "tags": []
+    },
+    {
+     "name": "Chicken Noodle Soup",
+     "ingredients": "chicken stock, chicken meat, carrots, celery, enriched egg noodles, peas, onions, modified food starch, bleached enriched flour, salt, chicken fat, yeast extract, sugar, chicken meat including chicken juices, maltodextrin, water, vegetables (celery, onions, carrots), dehydrated whey ( milk ), garlic, soy protein isolate, spices, turmeric, cornstarch, beta carotene, dehydrated chicken, citric acid",
+     "allergens": "EGG, MILK, SOY, WHEAT",
+     "tags": []
+    },
+    {
+     "name": "Chef's Salad",
+     "ingredients": "romaine lettuce, eggs , ( non-halal ) ham, ( non-halal ) bacon, turkey, cucumber, cherry tomatoes, cheddar cheese, ranch dressing ( soybean oil, vinegar, buttermilk , sugar, egg yolks, salt, food starch, whey, xanthan gum, garlic, onions, spice)",
+     "allergens": "EGG, MILK, SOY",
+     "tags": [
+      "gluten-free"
+     ]
+    },
+    {
+     "name": "Performance Bar",
+     "ingredients": "Seasonal Assortment of Fresh Vegetables, Salads, Beans, Whole Grains, Hard Boiled Eggs , Baked Chicken, Tofu, Hummus, Spinach",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Pasta Alfredo",
+     "ingredients": "pasta ( wheat ), white sauce (cream, butter, milk powder, flour [ wheat ], garlic, nutmeg, onion powder, white pepper, salt), mozzarella & parmesan cheese ( milk )",
+     "allergens": "MILK, WHEAT",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Penne Pasta (Gluten-Free)",
+     "ingredients": "brown rice, rice bran, water",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    }
+   ],
+   "Dinner": [
+    {
+     "name": "Creole Meatloaf",
+     "ingredients": "beef, onions, bread crumbs, parsley, garlic, ketchup, eggs , cayenne pepper, paprika, cuminseed, herb de provence, salt, meatloaf creole glaze (ketchup, herb de provence, bbq sauce [ketchup, water, apple cider vinegar, lemon juice, molasses, dijon mustard, chipotle peppers, adobo sauce, tamari, ginger, garlic, chili powder, liquid smoke, salt, pepper])",
+     "allergens": "EGG, SOY, WHEAT",
+     "tags": []
+    },
+    {
+     "name": "Charred Blackened Tofu Steak",
+     "ingredients": "tofu ( soy ), oat milk , canola/olive oil blend, blackened seasoning (salt, chili pepper, paprika, garlic, red pepper), chicken flavor seasoning (garlic, salt, onion, spices, orange peel, paprika, bell peppers), onion, garlic, flour ( wheat ), cajun seasoning (garlic, black pepper, cayenne pepper, oregano, chili pepper, sea salt), nutritional yeast, vegetable soup base (contains carrots, celery, mushroom)",
+     "allergens": "SOY, WHEAT",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Seasonal Vegetable Board",
+     "ingredients": "seasonal roasted vegetables with olive/canola oil blend, salt, pepper",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Roasted Broccoli",
+     "ingredients": "broccoli, olive oil, salt, pepper",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Garlic Mashed Potatoes",
+     "ingredients": "potatoes, cream, butter ( milk ), canola/olive oil blend, garlic, salt, pepper",
+     "allergens": "MILK",
+     "tags": [
+      "gluten-free",
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Wild Rice Pilaf with Cranberries",
+     "ingredients": "brown rice, wild rice, cranberries, onions, carrot, vegetable soup base, apple cider vinegar, shallots, white wine vinegar, salt",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Caramelized Cipollini Onions",
+     "ingredients": "Cipollini onions, vegetable base, olive/canola oil blend, brown sugar, balsamic vinegar, fresh thyme, garlic, parsley, salt, pepper",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Grilled Chicken",
+     "ingredients": "[ HALAL ] chicken, canola/olive oil blend, salt, pepper",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Grilled Vegan/Vegetarian",
+     "ingredients": "chef's choice grilled vegan OR vegetarian option",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Panini Station",
+     "ingredients": "(assorted) breads ( egg , soy , wheat ), cheeses ( milk ), deli meats, lettuce, tomatoes, and onions",
+     "allergens": "EGG, MILK, SOY, WHEAT",
+     "tags": []
+    },
+    {
+     "name": "Soup of the Day",
+     "ingredients": "chef's choice soup of the day",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Composed Salad",
+     "ingredients": "chef's choice composed salad",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Performance Bar",
+     "ingredients": "Seasonal Assortment of Fresh Vegetables, Salads, Beans, Whole Grains, Hard Boiled Eggs , Baked Chicken, Tofu, Hummus, Spinach",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Pasta Pesto",
+     "ingredients": "pasta ( wheat ), pesto sauce (basil, canola oil, parmesan cheese [ milk ], extra virgin olive oil, garlic, lemon juice concentrate, natural flavor, ascorbic acid, xanthan gum, soy lecithin, chamomile extract, rosemary extract, salt)",
+     "allergens": "MILK, SOY, WHEAT",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Penne Pasta (Gluten-Free)",
+     "ingredients": "brown rice, rice bran, water",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    }
+   ]
+  },
+  "Lakeside": {
+   "Breakfast": [
+    {
+     "name": "Steel Cut Oatmeal",
+     "ingredients": "steel cut oats",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Chef's Choice Overnight Oats",
+     "ingredients": "",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Scrambled Eggs",
+     "ingredients": "eggs , canola/olive oil blend, salt",
+     "allergens": "EGG",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Hard Boiled Eggs",
+     "ingredients": "eggs",
+     "allergens": "EGG",
+     "tags": [
+      "gluten-free",
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Chilaquiles with Roasted Tomato Salsa",
+     "ingredients": "flour tortilla ( wheat ), eggs , onion, cilantro, cojita cheese ( milk ), sour cream ( milk ), roasted tomato salsa (tomatoes, chipotle peppers, adobo sauce, garlic, canola/olive oil blend, salt), radish, garlic, canola/olive oil blend, salt",
+     "allergens": "EGG, MILK, SOY, WHEAT",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Double Smoked Bacon",
+     "ingredients": "bacon, salt, sugar, sodium phosphate, sodium erythorbate, sodium nitrite",
+     "allergens": "",
+     "tags": [
+      "gluten-free"
+     ]
+    },
+    {
+     "name": "Hash Brown Patty",
+     "ingredients": "potatoes, oil (canola oil, corn oil, cottonseed oil, palm oil, soybean oil, or sunflower oil), salt, onion powder, natural flavor, dextrose, disodium dihydrogen pyrophosphate",
+     "allergens": "SOY",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Tasty Tofu Scramble",
+     "ingredients": "tofu ( soy ), seasonal vegetables, canola/olive oil blend, salt, pepper, turmeric, garlic",
+     "allergens": "SOY",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Buttermilk Pancakes",
+     "ingredients": "wheat flour, malted barley flour, enzymes, ascorbic acid, sugar, soy flour, sodium bicarbonate, sodium aluminum phosphate, aluminum sulfate, monocalcium phosphate, canola or soybean oil, dextrose, salt, buttermilk ( milk ), mono-diglycerides, soy lecithin, eggs",
+     "allergens": "EGG, MILK, SOY, WHEAT",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Waffles",
+     "ingredients": "enriched wheat flour, sugar, soybean oil, leavings, buckwheat flour, buttermilk ( milk ), natural flavors, artificial flavors, wheat bran, rice flour, yellow corn flour, whole oat flour, whey ( milk ), whole egg , salt, dextrose, wheat starch, natural flavors, artificial flavor, malted barley flour, lactic acid",
+     "allergens": "EGG, MILK, SOY, WHEAT",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Gluten-Free Waffles",
+     "ingredients": "white rice flour, degerminated corn flour, cane sugar, soy flour, baking powder, canola oil, salt, natural flavor, xanthan gum",
+     "allergens": "SOY",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Seasonal Fruit",
+     "ingredients": "seasonal fresh fruit",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Assorted Allergy-Friendly Items",
+     "ingredients": "sliced bread, alternative milk , vegan yogurt, chia seed puddings, overnight oats, seed bars, granola, and/or condiments) Free from the top food allergens. Please refer to packaging for ingredient information",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    }
+   ],
+   "Lunch": [
+    {
+     "name": "Sausage Bar Station",
+     "ingredients": "beef pork sausage, bratwurst sausage, plant-forward italian hot link, hot dog bun, pretzels, potato hot dog bun, ketchup, dill pickles, pickle relish, sauerkraut, curry powder, smoky aioli sauce",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Veggie Hot Dog",
+     "ingredients": "vital wheat gluten, expeller pressed safflower oil, expeller pressed palm fruit oil, naturally flavored yeast extract, barley malt, tomato paste, apple cider vinegar, paprika, sea salt, onions, spices, whole wheat flour, garlic, natural liquid smoke, caraway, celery seed, ground mustardseed, paprika oleoresin color",
+     "allergens": "WHEAT",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Seasonal Steamed Vegetables",
+     "ingredients": "seasonal vegetables, salt",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Seasonal Vegetable Board",
+     "ingredients": "seasonal roasted vegetables with olive/canola oil blend, salt, pepper",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Caramelized Onions & Peppers",
+     "ingredients": "onions, bell peppers, canola/olive oil blend, salt",
+     "allergens": "",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Hot Dog Bun",
+     "ingredients": "enriched unbleached wheat flour ( wheat flour, malted barley flour), sugar, yeast, soybean oil, vital wheat gluten, salt, ammonium sulfate, sodium stearoyl lactylate, ascorbic acid, monocalcium phosphate, calcium sulfate, enzymes, calcium propionate",
+     "allergens": "SOY, WHEAT",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "French Fries",
+     "ingredients": "potatoes, canola oil, corn oil, cottonseed oil, palm oil, soybean oil, sunflower oil, modified food starch, rice flour, dextrin, dextrose, xanthan gum, sea salt, sugar, leavening, garlic powder, spices, natural flavors, onion powder",
+     "allergens": "SOY",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Burger Bar",
+     "ingredients": "",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Turkey Burger",
+     "ingredients": "white turkey, salt, spices, granulated garlic, onion powder, olive oil, natural flavorings, silicon dioxide",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Chipotle Black Bean Patty",
+     "ingredients": "cooked black beans, cooked brown rice, onions, vegetable oil (corn, canola and/or sunflower oil), corn, soy flour, tomatoes, onion powder, wheat gluten, egg whites, bulgur wheat , green chiles, calcium caseinate ( milk ), corn starch, tomato powder, tomato juice, salt, garlic powder, natural flavor, soy sauce powder ( soybeans , wheat , salt), jalapeno peppers, gum arabic, cooked onion, carrot juice concentrate, xanthan gum",
+     "allergens": "EGG, MILK, SOY, WHEAT",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Handmade Pizza",
+     "ingredients": "wheat flour, yeast, sugar, olive oil, mozzarella cheese ( milk ), marinara sauce",
+     "allergens": "MILK, WHEAT",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Panini Station",
+     "ingredients": "(assorted) breads ( egg , soy , wheat ), cheeses ( milk ), deli meats, lettuce, tomatoes, and onions",
+     "allergens": "EGG, MILK, SOY, WHEAT",
+     "tags": []
+    },
+    {
+     "name": "Soup of the Day",
+     "ingredients": "chef's choice soup of the day",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Assorted Bread",
+     "ingredients": "",
+     "allergens": "SESAME, SOY, WHEAT",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Composed Salad",
+     "ingredients": "chef's choice composed salad",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Performance Bar",
+     "ingredients": "Seasonal Assortment of Fresh Vegetables, Salads, Beans, Whole Grains, Hard Boiled Eggs , Baked Chicken, Tofu, Hummus, Spinach",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Craveable Grains",
+     "ingredients": "** No Alliums: this includes garlic, onion, shallots, leeks, chives, scallions/ green onions, and any similar wild varieties, such as ramps. ** No Root vegetables/Tubers: this includes potatoes of any variety, beets, carrots, radishes, turnips, ginger, and fresh turmeric root. ** No Mushrooms/Fungi of any kind.",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Flavor Forward Legumes",
+     "ingredients": "** No Alliums: this includes garlic, onion, shallots, leeks, chives, scallions/ green onions, and any similar wild varieties, such as ramps. ** No Root vegetables/Tubers: this includes potatoes of any variety, beets, carrots, radishes, turnips, ginger, and fresh turmeric root. ** No Mushrooms/Fungi of any kind.",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Pasta Alfredo",
+     "ingredients": "pasta ( wheat ), white sauce (cream, butter, milk powder, flour [ wheat ], garlic, nutmeg, onion powder, white pepper, salt), mozzarella & parmesan cheese ( milk )",
+     "allergens": "MILK, WHEAT",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Pasta Marinara",
+     "ingredients": "pasta ( wheat ), marinara sauce ( soy ), canola/olive oil blend",
+     "allergens": "SOY, WHEAT",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Penne Pasta (Gluten-Free)",
+     "ingredients": "brown rice, rice bran, water",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    }
+   ],
+   "Dinner": [
+    {
+     "name": "Meatloaf",
+     "ingredients": "beef, mushrooms, meatloaf seasoning [panko bread crumbs, egg , onion, tomato paste, garlic, salt, cayenne pepper, thyme, paprika, parsley, herbs de provence], meatloaf glaze [ketchup, bbq sauce, herbs de provence]",
+     "allergens": "EGG, SOY, WHEAT",
+     "tags": []
+    },
+    {
+     "name": "Charred Blackened Tofu Steak",
+     "ingredients": "tofu ( soy ), oat milk , canola/olive oil blend, blackened seasoning (salt, chili pepper, paprika, garlic, red pepper), chicken flavor seasoning (garlic, salt, onion, spices, orange peel, paprika, bell peppers), onion, garlic, flour ( wheat ), cajun seasoning (garlic, black pepper, cayenne pepper, oregano, chili pepper, sea salt), nutritional yeast, vegetable soup base (contains carrots, celery, mushroom)",
+     "allergens": "SOY, WHEAT",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Seasonal Vegetable Board",
+     "ingredients": "seasonal roasted vegetables with olive/canola oil blend, salt, pepper",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Garlic Mashed Potatoes",
+     "ingredients": "potatoes, cream, butter ( milk ), canola/olive oil blend, garlic, salt, pepper",
+     "allergens": "MILK",
+     "tags": [
+      "gluten-free",
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Creamed Spinach",
+     "ingredients": "spinach, flour ( wheat ), sour cream ( milk ), butter ( milk ), onions, nutmeg, salt",
+     "allergens": "MILK, WHEAT",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Assorted Dinner Rolls",
+     "ingredients": "unbleached wheat flour, malted barley flour, sour culture, salt, yeast, sesame seeds, amaranth, poppy seeds, whole wheat flour, dark rye flour, malt powder ( milk ), honey, extra virgin olive oil, semolina ( wheat ), wheat germ",
+     "allergens": "MILK, SESAME, WHEAT",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Smothered Chicken",
+     "ingredients": "chicken, all-purpose flour, onions, garlic powder, onion powder, poultry seasoning, smoked paprika, canola oil, chicken soup base, chicken broth, heavy cream, cornstarch, parsley, thyme, salt, and pepper.",
+     "allergens": "MILK, SOY, WHEAT",
+     "tags": []
+    },
+    {
+     "name": "Nola Dirty Rice",
+     "ingredients": "rice, bell pepper, onion, thyme, parsley, garlic, beef, chicken liver, chicken stock, gumbo file, cajun seasoning, butter, salt, pepper, oil",
+     "allergens": "MILK, TRACEALLERGENS",
+     "tags": []
+    },
+    {
+     "name": "Seasonal Steamed Vegetables",
+     "ingredients": "seasonal vegetables, salt",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Creamy Mac & Cheese",
+     "ingredients": "macaroni ( wheat ), cheese sauce (parmesan cheese, white cheddar cheese, fontina cheese, whole milk , butter, flour, Dijon mustard, onions, salt, nutmeg, bay leaf [ milk , wheat ])",
+     "allergens": "MILK, WHEAT",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Hush-puppies",
+     "ingredients": "onions, enriched yellow corn meal, enriched bleached flour, soybean oil with dimethylpolysiloxane, sugar, buttermilk , salt, leavening, spice, dried parsley, guar gum, fried in canola oil",
+     "allergens": "MILK, SOY, WHEAT",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Soup of the Day",
+     "ingredients": "chef's choice soup of the day",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Assorted Bread",
+     "ingredients": "",
+     "allergens": "SESAME, SOY, WHEAT",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Composed Salad",
+     "ingredients": "chef's choice composed salad",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Performance Bar",
+     "ingredients": "Seasonal Assortment of Fresh Vegetables, Salads, Beans, Whole Grains, Hard Boiled Eggs , Baked Chicken, Tofu, Hummus, Spinach",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Craveable Grains",
+     "ingredients": "** No Alliums: this includes garlic, onion, shallots, leeks, chives, scallions/ green onions, and any similar wild varieties, such as ramps. ** No Root vegetables/Tubers: this includes potatoes of any variety, beets, carrots, radishes, turnips, ginger, and fresh turmeric root. ** No Mushrooms/Fungi of any kind.",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Flavor Forward Legumes",
+     "ingredients": "** No Alliums: this includes garlic, onion, shallots, leeks, chives, scallions/ green onions, and any similar wild varieties, such as ramps. ** No Root vegetables/Tubers: this includes potatoes of any variety, beets, carrots, radishes, turnips, ginger, and fresh turmeric root. ** No Mushrooms/Fungi of any kind.",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Pasta Pesto",
+     "ingredients": "pasta ( wheat ), pesto sauce (basil, canola oil, parmesan cheese [ milk ], extra virgin olive oil, garlic, lemon juice concentrate, natural flavor, ascorbic acid, xanthan gum, soy lecithin, chamomile extract, rosemary extract, salt)",
+     "allergens": "MILK, SOY, WHEAT",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Pasta Marinara",
+     "ingredients": "pasta ( wheat ), marinara sauce ( soy ), canola/olive oil blend",
+     "allergens": "SOY, WHEAT",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Penne Pasta (Gluten-Free)",
+     "ingredients": "brown rice, rice bran, water",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    }
+   ]
+  },
+  "Ricker": {
+   "Breakfast": [
+    {
+     "name": "Steel Cut Oatmeal",
+     "ingredients": "steel cut oats",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Chef's Choice Overnight Oats",
+     "ingredients": "",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Scrambled Eggs",
+     "ingredients": "eggs , canola/olive oil blend, salt",
+     "allergens": "EGG",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Hard Boiled Eggs",
+     "ingredients": "eggs",
+     "allergens": "EGG",
+     "tags": [
+      "gluten-free",
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Chilaquiles with Roasted Tomato Salsa",
+     "ingredients": "flour tortilla ( wheat ), eggs , onion, cilantro, cojita cheese ( milk ), sour cream ( milk ), roasted tomato salsa (tomatoes, chipotle peppers, adobo sauce, garlic, canola/olive oil blend, salt), radish, garlic, canola/olive oil blend, salt",
+     "allergens": "EGG, MILK, SOY, WHEAT",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Double Smoked Bacon",
+     "ingredients": "bacon, salt, sugar, sodium phosphate, sodium erythorbate, sodium nitrite",
+     "allergens": "",
+     "tags": [
+      "gluten-free"
+     ]
+    },
+    {
+     "name": "Hash Brown Patty",
+     "ingredients": "potatoes, oil (canola oil, corn oil, cottonseed oil, palm oil, soybean oil, or sunflower oil), salt, onion powder, natural flavor, dextrose, disodium dihydrogen pyrophosphate",
+     "allergens": "SOY",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Tasty Tofu Scramble",
+     "ingredients": "tofu ( soy ), seasonal vegetables, canola/olive oil blend, salt, pepper, turmeric, garlic",
+     "allergens": "SOY",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Buttermilk Pancakes",
+     "ingredients": "wheat flour, malted barley flour, enzymes, ascorbic acid, sugar, soy flour, sodium bicarbonate, sodium aluminum phosphate, aluminum sulfate, monocalcium phosphate, canola or soybean oil, dextrose, salt, buttermilk ( milk ), mono-diglycerides, soy lecithin, eggs",
+     "allergens": "EGG, MILK, SOY, WHEAT",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Waffles",
+     "ingredients": "enriched wheat flour, sugar, soybean oil, leavings, buckwheat flour, buttermilk ( milk ), natural flavors, artificial flavors, wheat bran, rice flour, yellow corn flour, whole oat flour, whey ( milk ), whole egg , salt, dextrose, wheat starch, natural flavors, artificial flavor, malted barley flour, lactic acid",
+     "allergens": "EGG, MILK, SOY, WHEAT",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Gluten-Free Waffles",
+     "ingredients": "white rice flour, degerminated corn flour, cane sugar, soy flour, baking powder, canola oil, salt, natural flavor, xanthan gum",
+     "allergens": "SOY",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Seasonal Fruit",
+     "ingredients": "seasonal fresh fruit",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Assorted Allergy-Friendly Items",
+     "ingredients": "sliced bread, alternative milk , vegan yogurt, chia seed puddings, overnight oats, seed bars, granola, and/or condiments) Free from the top food allergens. Please refer to packaging for ingredient information",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    }
+   ],
+   "Lunch": [
+    {
+     "name": "Baked Salmon",
+     "ingredients": "salmon ( fish ), lemon juice, sea salt",
+     "allergens": "FISH",
+     "tags": [
+      "gluten-free"
+     ]
+    },
+    {
+     "name": "Herb-Marinated Lemon Tofu",
+     "ingredients": "lemon herb tofu (tofu [ soy ], lemon juice, canola/olive oil, garlic, oregano, rosemary, thyme, parsley, salt, pepper), squash, zucchini",
+     "allergens": "SOY",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Seasonal Steamed Vegetables",
+     "ingredients": "seasonal vegetables, salt",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Seasonal Vegetable Board",
+     "ingredients": "seasonal roasted vegetables with olive/canola oil blend, salt, pepper",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Honey-Kissed Asparagus",
+     "ingredients": "asparagus, white miso ( soy ), garlic, olive/canola oil blend, honey, salt, black pepper",
+     "allergens": "SOY",
+     "tags": [
+      "gluten-free",
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Lemon Herb Rice Pilaf",
+     "ingredients": "long grain rice, vegetable soup base, onions, celery, garlic, lemon zest, fresh lemon juice, parsley, green onions, thyme, oregano, bay leaf, olive/canola oil blend, butter ( milk ), black pepper, salt",
+     "allergens": "MILK",
+     "tags": [
+      "gluten-free",
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Linguine Aglio e Olio",
+     "ingredients": "linguine pasta ( wheat ), garlic, olive/canola oil blend, parsley, red pepper flakes, salt, black pepper",
+     "allergens": "WHEAT",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Lemon Beurre Blanc",
+     "ingredients": "[ NON-HALAL ] lemon juice, dry white wine (alcohol), shallots, heavy cream, butter ( milk ), salt",
+     "allergens": "MILK",
+     "tags": [
+      "gluten-free",
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Burger Bar",
+     "ingredients": "",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Grilled Chicken",
+     "ingredients": "[ HALAL ] chicken, canola/olive oil blend, salt, pepper",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Grilled Vegan/Vegetarian",
+     "ingredients": "chef's choice grilled vegan OR vegetarian option",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Handmade Pizza",
+     "ingredients": "wheat flour, yeast, sugar, olive oil, mozzarella cheese ( milk ), marinara sauce",
+     "allergens": "MILK, WHEAT",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Panini Station",
+     "ingredients": "(assorted) breads ( egg , soy , wheat ), cheeses ( milk ), deli meats, lettuce, tomatoes, and onions",
+     "allergens": "EGG, MILK, SOY, WHEAT",
+     "tags": []
+    },
+    {
+     "name": "Soup of the Day",
+     "ingredients": "chef's choice soup of the day",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Assorted Bread",
+     "ingredients": "",
+     "allergens": "SESAME, SOY, WHEAT",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Composed Salad",
+     "ingredients": "chef's choice composed salad",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Performance Bar",
+     "ingredients": "Seasonal Assortment of Fresh Vegetables, Salads, Beans, Whole Grains, Hard Boiled Eggs , Baked Chicken, Tofu, Hummus, Spinach",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Craveable Grains",
+     "ingredients": "** No Alliums: this includes garlic, onion, shallots, leeks, chives, scallions/ green onions, and any similar wild varieties, such as ramps. ** No Root vegetables/Tubers: this includes potatoes of any variety, beets, carrots, radishes, turnips, ginger, and fresh turmeric root. ** No Mushrooms/Fungi of any kind.",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Flavor Forward Legumes",
+     "ingredients": "** No Alliums: this includes garlic, onion, shallots, leeks, chives, scallions/ green onions, and any similar wild varieties, such as ramps. ** No Root vegetables/Tubers: this includes potatoes of any variety, beets, carrots, radishes, turnips, ginger, and fresh turmeric root. ** No Mushrooms/Fungi of any kind.",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Pasta Alfredo",
+     "ingredients": "pasta ( wheat ), white sauce (cream, butter, milk powder, flour [ wheat ], garlic, nutmeg, onion powder, white pepper, salt), mozzarella & parmesan cheese ( milk )",
+     "allergens": "MILK, WHEAT",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Pasta Marinara",
+     "ingredients": "pasta ( wheat ), marinara sauce ( soy ), canola/olive oil blend",
+     "allergens": "SOY, WHEAT",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Penne Pasta (Gluten-Free)",
+     "ingredients": "brown rice, rice bran, water",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    }
+   ],
+   "Dinner": [
+    {
+     "name": "Grilled Tri Tip",
+     "ingredients": "beef, canola/olive oil blend, salt, pepper",
+     "allergens": "",
+     "tags": [
+      "gluten-free"
+     ]
+    },
+    {
+     "name": "Charred Blackened Tofu Steak",
+     "ingredients": "tofu ( soy ), oat milk , canola/olive oil blend, blackened seasoning (salt, chili pepper, paprika, garlic, red pepper), chicken flavor seasoning (garlic, salt, onion, spices, orange peel, paprika, bell peppers), onion, garlic, flour ( wheat ), cajun seasoning (garlic, black pepper, cayenne pepper, oregano, chili pepper, sea salt), nutritional yeast, vegetable soup base (contains carrots, celery, mushroom)",
+     "allergens": "SOY, WHEAT",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Seasonal Steamed Vegetables",
+     "ingredients": "seasonal vegetables, salt",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Seasonal Vegetable Board",
+     "ingredients": "seasonal roasted vegetables with olive/canola oil blend, salt, pepper",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Charred Broccolini",
+     "ingredients": "broccolini, lemon juice, lemon zest, garlic, olive/canola oil blend, salt, pepper",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Roasted Garlic Herb Potatoes",
+     "ingredients": "potatoes, garlic, fresh herbs, olive/canola oil blend, salt, and pepper",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Wild Rice Pilaf with Cranberries",
+     "ingredients": "brown rice, wild rice, cranberries, onions, carrot, vegetable soup base, apple cider vinegar, shallots, white wine vinegar, salt",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Caramelized Cipollini Onions",
+     "ingredients": "Cipollini onions, vegetable base, olive/canola oil blend, brown sugar, balsamic vinegar, fresh thyme, garlic, parsley, salt, pepper",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Burger Bar",
+     "ingredients": "",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Grilled Chicken",
+     "ingredients": "[ HALAL ] chicken, canola/olive oil blend, salt, pepper",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Grilled Vegan/Vegetarian",
+     "ingredients": "chef's choice grilled vegan OR vegetarian option",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Panini Station",
+     "ingredients": "(assorted) breads ( egg , soy , wheat ), cheeses ( milk ), deli meats, lettuce, tomatoes, and onions",
+     "allergens": "EGG, MILK, SOY, WHEAT",
+     "tags": []
+    },
+    {
+     "name": "Soup of the Day",
+     "ingredients": "chef's choice soup of the day",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Assorted Bread",
+     "ingredients": "",
+     "allergens": "SESAME, SOY, WHEAT",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Composed Salad",
+     "ingredients": "chef's choice composed salad",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Performance Bar",
+     "ingredients": "Seasonal Assortment of Fresh Vegetables, Salads, Beans, Whole Grains, Hard Boiled Eggs , Baked Chicken, Tofu, Hummus, Spinach",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Craveable Grains",
+     "ingredients": "** No Alliums: this includes garlic, onion, shallots, leeks, chives, scallions/ green onions, and any similar wild varieties, such as ramps. ** No Root vegetables/Tubers: this includes potatoes of any variety, beets, carrots, radishes, turnips, ginger, and fresh turmeric root. ** No Mushrooms/Fungi of any kind.",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Flavor Forward Legumes",
+     "ingredients": "** No Alliums: this includes garlic, onion, shallots, leeks, chives, scallions/ green onions, and any similar wild varieties, such as ramps. ** No Root vegetables/Tubers: this includes potatoes of any variety, beets, carrots, radishes, turnips, ginger, and fresh turmeric root. ** No Mushrooms/Fungi of any kind.",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Pasta Pesto",
+     "ingredients": "pasta ( wheat ), pesto sauce (basil, canola oil, parmesan cheese [ milk ], extra virgin olive oil, garlic, lemon juice concentrate, natural flavor, ascorbic acid, xanthan gum, soy lecithin, chamomile extract, rosemary extract, salt)",
+     "allergens": "MILK, SOY, WHEAT",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Pasta Marinara",
+     "ingredients": "pasta ( wheat ), marinara sauce ( soy ), canola/olive oil blend",
+     "allergens": "SOY, WHEAT",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Penne Pasta (Gluten-Free)",
+     "ingredients": "brown rice, rice bran, water",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    }
+   ]
+  },
+  "Stern": {
+   "Breakfast": [
+    {
+     "name": "Steel Cut Oatmeal",
+     "ingredients": "steel cut oats",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Chef's Choice Overnight Oats",
+     "ingredients": "",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Scrambled Eggs",
+     "ingredients": "eggs , canola/olive oil blend, salt",
+     "allergens": "EGG",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Hard Boiled Eggs",
+     "ingredients": "eggs",
+     "allergens": "EGG",
+     "tags": [
+      "gluten-free",
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Chilaquiles with Roasted Tomato Salsa",
+     "ingredients": "flour tortilla ( wheat ), eggs , onion, cilantro, cojita cheese ( milk ), sour cream ( milk ), roasted tomato salsa (tomatoes, chipotle peppers, adobo sauce, garlic, canola/olive oil blend, salt), radish, garlic, canola/olive oil blend, salt",
+     "allergens": "EGG, MILK, SOY, WHEAT",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Pork Sausage Power Scramble",
+     "ingredients": "eggs , pork sausage, seasonal vegetables, canola/olive oil blend, salt",
+     "allergens": "EGG, MILK, PEANUTS, SOY",
+     "tags": []
+    },
+    {
+     "name": "Hash Brown Patty",
+     "ingredients": "potatoes, oil (canola oil, corn oil, cottonseed oil, palm oil, soybean oil, or sunflower oil), salt, onion powder, natural flavor, dextrose, disodium dihydrogen pyrophosphate",
+     "allergens": "SOY",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Tasty Tofu Scramble",
+     "ingredients": "tofu ( soy ), seasonal vegetables, canola/olive oil blend, salt, pepper, turmeric, garlic",
+     "allergens": "SOY",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Buttermilk Pancakes",
+     "ingredients": "wheat flour, malted barley flour, enzymes, ascorbic acid, sugar, soy flour, sodium bicarbonate, sodium aluminum phosphate, aluminum sulfate, monocalcium phosphate, canola or soybean oil, dextrose, salt, buttermilk ( milk ), mono-diglycerides, soy lecithin, eggs",
+     "allergens": "EGG, MILK, SOY, WHEAT",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Gluten-Free Waffles",
+     "ingredients": "white rice flour, degerminated corn flour, cane sugar, soy flour, baking powder, canola oil, salt, natural flavor, xanthan gum",
+     "allergens": "SOY",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Seasonal Fruit",
+     "ingredients": "seasonal fresh fruit",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Assorted Allergy-Friendly Items",
+     "ingredients": "sliced bread, alternative milk , vegan yogurt, chia seed puddings, overnight oats, seed bars, granola, and/or condiments) Free from the top food allergens. Please refer to packaging for ingredient information",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    }
+   ],
+   "Lunch": [
+    {
+     "name": "Seared Cod",
+     "ingredients": "Cod , Lemon, Parsley, Thyme, Cherry tomatoes, Salt, Black pepper, Paprika",
+     "allergens": "FISH, SOY",
+     "tags": [
+      "gluten-free"
+     ]
+    },
+    {
+     "name": "Herb-Marinated Lemon Tofu",
+     "ingredients": "lemon herb tofu (tofu [ soy ], lemon juice, canola/olive oil, garlic, oregano, rosemary, thyme, parsley, salt, pepper), squash, zucchini",
+     "allergens": "SOY",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Seasonal Steamed Vegetables",
+     "ingredients": "seasonal vegetables, salt",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Seasonal Vegetable Board",
+     "ingredients": "seasonal roasted vegetables with olive/canola oil blend, salt, pepper",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Honey-Kissed Asparagus",
+     "ingredients": "asparagus, white miso ( soy ), garlic, olive/canola oil blend, honey, salt, black pepper",
+     "allergens": "SOY",
+     "tags": [
+      "gluten-free",
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Lemon Herb Rice Pilaf",
+     "ingredients": "long grain rice, vegetable soup base, onions, celery, garlic, lemon zest, fresh lemon juice, parsley, green onions, thyme, oregano, bay leaf, olive/canola oil blend, butter ( milk ), black pepper, salt",
+     "allergens": "MILK",
+     "tags": [
+      "gluten-free",
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Linguine Aglio e Olio",
+     "ingredients": "linguine pasta ( wheat ), garlic, olive/canola oil blend, parsley, red pepper flakes, salt, black pepper",
+     "allergens": "WHEAT",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Lemon Beurre Blanc",
+     "ingredients": "[ NON-HALAL ] lemon juice, dry white wine (alcohol), shallots, heavy cream, butter ( milk ), salt",
+     "allergens": "MILK",
+     "tags": [
+      "gluten-free",
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Hawaiian Pizza",
+     "ingredients": "ham, pineapple, pizza dough, canola/olive oil blend, mozzarella cheese, marinara sauce",
+     "allergens": "MILK, SOY, WHEAT",
+     "tags": []
+    },
+    {
+     "name": "Cheese Pizza",
+     "ingredients": "pizza dough, tomato sauce, mozzarella cheese, parmesan cheese",
+     "allergens": "MILK, SOY, WHEAT",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Grilled Vegan/Vegetarian",
+     "ingredients": "chef's choice grilled vegan OR vegetarian option",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Panini Station",
+     "ingredients": "(assorted) breads ( egg , soy , wheat ), cheeses ( milk ), deli meats, lettuce, tomatoes, and onions",
+     "allergens": "EGG, MILK, SOY, WHEAT",
+     "tags": []
+    },
+    {
+     "name": "Soup of the Day",
+     "ingredients": "chef's choice soup of the day",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Assorted Bread",
+     "ingredients": "",
+     "allergens": "SESAME, SOY, WHEAT",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Composed Salad",
+     "ingredients": "chef's choice composed salad",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Pasta Alfredo",
+     "ingredients": "pasta ( wheat ), white sauce (cream, butter, milk powder, flour [ wheat ], garlic, nutmeg, onion powder, white pepper, salt), mozzarella & parmesan cheese ( milk )",
+     "allergens": "MILK, WHEAT",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Pasta Marinara",
+     "ingredients": "pasta ( wheat ), marinara sauce ( soy ), canola/olive oil blend",
+     "allergens": "SOY, WHEAT",
+     "tags": [
+      "vegan"
+     ]
+    }
+   ],
+   "Dinner": [
+    {
+     "name": "Homestyle Beef Stew",
+     "ingredients": "[ HALAL ] beef, celery, carrot, onion, beef soup base, tomato, tomato paste, potato starch, canola/olive oil blend, salt, black pepper",
+     "allergens": "",
+     "tags": [
+      "gluten-free"
+     ]
+    },
+    {
+     "name": "Charred Blackened Tofu Steak",
+     "ingredients": "tofu ( soy ), oat milk , canola/olive oil blend, blackened seasoning (salt, chili pepper, paprika, garlic, red pepper), chicken flavor seasoning (garlic, salt, onion, spices, orange peel, paprika, bell peppers), onion, garlic, flour ( wheat ), cajun seasoning (garlic, black pepper, cayenne pepper, oregano, chili pepper, sea salt), nutritional yeast, vegetable soup base (contains carrots, celery, mushroom)",
+     "allergens": "SOY, WHEAT",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Seasonal Steamed Vegetables",
+     "ingredients": "seasonal vegetables, salt",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Seasonal Vegetable Board",
+     "ingredients": "seasonal roasted vegetables with olive/canola oil blend, salt, pepper",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Charred Broccolini",
+     "ingredients": "broccolini, lemon juice, lemon zest, garlic, olive/canola oil blend, salt, pepper",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Roasted Garlic Herb Potatoes",
+     "ingredients": "potatoes, garlic, fresh herbs, olive/canola oil blend, salt, and pepper",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Wild Rice Pilaf with Cranberries",
+     "ingredients": "brown rice, wild rice, cranberries, onions, carrot, vegetable soup base, apple cider vinegar, shallots, white wine vinegar, salt",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Caramelized Cipollini Onions",
+     "ingredients": "Cipollini onions, vegetable base, olive/canola oil blend, brown sugar, balsamic vinegar, fresh thyme, garlic, parsley, salt, pepper",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Burger Bar",
+     "ingredients": "",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Grilled Chicken",
+     "ingredients": "[ HALAL ] chicken, canola/olive oil blend, salt, pepper",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Grilled Vegan/Vegetarian",
+     "ingredients": "chef's choice grilled vegan OR vegetarian option",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Panini Station",
+     "ingredients": "(assorted) breads ( egg , soy , wheat ), cheeses ( milk ), deli meats, lettuce, tomatoes, and onions",
+     "allergens": "EGG, MILK, SOY, WHEAT",
+     "tags": []
+    },
+    {
+     "name": "Soup of the Day",
+     "ingredients": "chef's choice soup of the day",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Assorted Bread",
+     "ingredients": "",
+     "allergens": "SESAME, SOY, WHEAT",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Composed Salad",
+     "ingredients": "chef's choice composed salad",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Performance Bar",
+     "ingredients": "Seasonal Assortment of Fresh Vegetables, Salads, Beans, Whole Grains, Hard Boiled Eggs , Baked Chicken, Tofu, Hummus, Spinach",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Craveable Grains",
+     "ingredients": "** No Alliums: this includes garlic, onion, shallots, leeks, chives, scallions/ green onions, and any similar wild varieties, such as ramps. ** No Root vegetables/Tubers: this includes potatoes of any variety, beets, carrots, radishes, turnips, ginger, and fresh turmeric root. ** No Mushrooms/Fungi of any kind.",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Flavor Forward Legumes",
+     "ingredients": "** No Alliums: this includes garlic, onion, shallots, leeks, chives, scallions/ green onions, and any similar wild varieties, such as ramps. ** No Root vegetables/Tubers: this includes potatoes of any variety, beets, carrots, radishes, turnips, ginger, and fresh turmeric root. ** No Mushrooms/Fungi of any kind.",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Pasta Pesto",
+     "ingredients": "pasta ( wheat ), pesto sauce (basil, canola oil, parmesan cheese [ milk ], extra virgin olive oil, garlic, lemon juice concentrate, natural flavor, ascorbic acid, xanthan gum, soy lecithin, chamomile extract, rosemary extract, salt)",
+     "allergens": "MILK, SOY, WHEAT",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Pasta Marinara",
+     "ingredients": "pasta ( wheat ), marinara sauce ( soy ), canola/olive oil blend",
+     "allergens": "SOY, WHEAT",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Penne Pasta (Gluten-Free)",
+     "ingredients": "brown rice, rice bran, water",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    }
+   ]
+  },
+  "Wilbur": {
+   "Breakfast": [
+    {
+     "name": "Steel Cut Oatmeal",
+     "ingredients": "steel cut oats",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Chef's Choice Overnight Oats",
+     "ingredients": "",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Scrambled Eggs",
+     "ingredients": "eggs , canola/olive oil blend, salt",
+     "allergens": "EGG",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Hard Boiled Eggs",
+     "ingredients": "eggs",
+     "allergens": "EGG",
+     "tags": [
+      "gluten-free",
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Chilaquiles with Roasted Tomato Salsa",
+     "ingredients": "flour tortilla ( wheat ), eggs , onion, cilantro, cojita cheese ( milk ), sour cream ( milk ), roasted tomato salsa (tomatoes, chipotle peppers, adobo sauce, garlic, canola/olive oil blend, salt), radish, garlic, canola/olive oil blend, salt",
+     "allergens": "EGG, MILK, SOY, WHEAT",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Double Smoked Bacon",
+     "ingredients": "bacon, salt, sugar, sodium phosphate, sodium erythorbate, sodium nitrite",
+     "allergens": "",
+     "tags": [
+      "gluten-free"
+     ]
+    },
+    {
+     "name": "Hash Brown Patty",
+     "ingredients": "potatoes, oil (canola oil, corn oil, cottonseed oil, palm oil, soybean oil, or sunflower oil), salt, onion powder, natural flavor, dextrose, disodium dihydrogen pyrophosphate",
+     "allergens": "SOY",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Tasty Tofu Scramble",
+     "ingredients": "tofu ( soy ), seasonal vegetables, canola/olive oil blend, salt, pepper, turmeric, garlic",
+     "allergens": "SOY",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Buttermilk Pancakes",
+     "ingredients": "wheat flour, malted barley flour, enzymes, ascorbic acid, sugar, soy flour, sodium bicarbonate, sodium aluminum phosphate, aluminum sulfate, monocalcium phosphate, canola or soybean oil, dextrose, salt, buttermilk ( milk ), mono-diglycerides, soy lecithin, eggs",
+     "allergens": "EGG, MILK, SOY, WHEAT",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Waffles",
+     "ingredients": "enriched wheat flour, sugar, soybean oil, leavings, buckwheat flour, buttermilk ( milk ), natural flavors, artificial flavors, wheat bran, rice flour, yellow corn flour, whole oat flour, whey ( milk ), whole egg , salt, dextrose, wheat starch, natural flavors, artificial flavor, malted barley flour, lactic acid",
+     "allergens": "EGG, MILK, SOY, WHEAT",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Gluten-Free Waffles",
+     "ingredients": "white rice flour, degerminated corn flour, cane sugar, soy flour, baking powder, canola oil, salt, natural flavor, xanthan gum",
+     "allergens": "SOY",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Seasonal Fruit",
+     "ingredients": "seasonal fresh fruit",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Assorted Allergy-Friendly Items",
+     "ingredients": "sliced bread, alternative milk , vegan yogurt, chia seed puddings, overnight oats, seed bars, granola, and/or condiments) Free from the top food allergens. Please refer to packaging for ingredient information",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    }
+   ],
+   "Lunch": [
+    {
+     "name": "Beef Taco Station",
+     "ingredients": "beef, cheddar, lettuce, tomato, onion, cilantro, jalapenos, beans, crema, olives, taco shells, lime wedges",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Taco Veggie Crumbles",
+     "ingredients": "plant-forward \"beef\" crumbles (pea protein, sunflower oil, spices, caramel color), yams, canola/olive oil blend, garlic, onion, lime juice, cumin, chipotle chili pepper, oregano, pepper",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Seasonal Steamed Vegetables",
+     "ingredients": "seasonal vegetables, salt",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Seasonal Vegetable Board",
+     "ingredients": "seasonal roasted vegetables with olive/canola oil blend, salt, pepper",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Charred Fajitas Vegetables",
+     "ingredients": "bell peppers, onions, mushrooms, squash, canola/olive oil blend, cumin, garlic, salt, pepper",
+     "allergens": "",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "White Rice Pilaf",
+     "ingredients": "white rice pilaf, carrot, onion, canola/olive oil blend, salt, white pepper, bay leaf, vegetable soup base",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "French Fries",
+     "ingredients": "potatoes, canola oil, corn oil, cottonseed oil, palm oil, soybean oil, sunflower oil, modified food starch, rice flour, dextrin, dextrose, xanthan gum, sea salt, sugar, leavening, garlic powder, spices, natural flavors, onion powder",
+     "allergens": "SOY",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Lemon Beurre Blanc",
+     "ingredients": "[ NON-HALAL ] lemon juice, dry white wine (alcohol), shallots, heavy cream, butter ( milk ), salt",
+     "allergens": "MILK",
+     "tags": [
+      "gluten-free",
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Grilled Chicken",
+     "ingredients": "[ HALAL ] chicken, canola/olive oil blend, salt, pepper",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Grilled Vegan/Vegetarian",
+     "ingredients": "chef's choice grilled vegan OR vegetarian option",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Handmade Pizza",
+     "ingredients": "wheat flour, yeast, sugar, olive oil, mozzarella cheese ( milk ), marinara sauce",
+     "allergens": "MILK, WHEAT",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Panini Station",
+     "ingredients": "(assorted) breads ( egg , soy , wheat ), cheeses ( milk ), deli meats, lettuce, tomatoes, and onions",
+     "allergens": "EGG, MILK, SOY, WHEAT",
+     "tags": []
+    },
+    {
+     "name": "Soup of the Day",
+     "ingredients": "chef's choice soup of the day",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Assorted Bread",
+     "ingredients": "",
+     "allergens": "SESAME, SOY, WHEAT",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Composed Salad",
+     "ingredients": "chef's choice composed salad",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Performance Bar",
+     "ingredients": "Seasonal Assortment of Fresh Vegetables, Salads, Beans, Whole Grains, Hard Boiled Eggs , Baked Chicken, Tofu, Hummus, Spinach",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Craveable Grains",
+     "ingredients": "** No Alliums: this includes garlic, onion, shallots, leeks, chives, scallions/ green onions, and any similar wild varieties, such as ramps. ** No Root vegetables/Tubers: this includes potatoes of any variety, beets, carrots, radishes, turnips, ginger, and fresh turmeric root. ** No Mushrooms/Fungi of any kind.",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Flavor Forward Legumes",
+     "ingredients": "** No Alliums: this includes garlic, onion, shallots, leeks, chives, scallions/ green onions, and any similar wild varieties, such as ramps. ** No Root vegetables/Tubers: this includes potatoes of any variety, beets, carrots, radishes, turnips, ginger, and fresh turmeric root. ** No Mushrooms/Fungi of any kind.",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Pasta Alfredo",
+     "ingredients": "pasta ( wheat ), white sauce (cream, butter, milk powder, flour [ wheat ], garlic, nutmeg, onion powder, white pepper, salt), mozzarella & parmesan cheese ( milk )",
+     "allergens": "MILK, WHEAT",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Pasta Marinara",
+     "ingredients": "pasta ( wheat ), marinara sauce ( soy ), canola/olive oil blend",
+     "allergens": "SOY, WHEAT",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Penne Pasta (Gluten-Free)",
+     "ingredients": "brown rice, rice bran, water",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    }
+   ],
+   "Dinner": [
+    {
+     "name": "Mongolian Beef & Broccoli Bowl",
+     "ingredients": "beef, mongolian sauce (tamari, hoisin sauce, sugar, vegetarian oyster sauce [ sesame , soy , wheat ]), broccoli, edamame ( soy ), shiitake mushrooms, brown rice, green onions, sriracha, canola/olive oil blend, salt, pepper",
+     "allergens": "SESAME, SHELLFISH, SOY, WHEAT",
+     "tags": []
+    },
+    {
+     "name": "Mapo Tofu",
+     "ingredients": "tofu, zucchini, mushroom, green onion, onion, garlic, ginger, canola/olive oil blend, salt, red pepper flakes, szechuan sauce (tamari sauce, hoisin, sugar, vegetarian oyster sauce, cayenne pepper, red pepper, peppercorn)",
+     "allergens": "SOY, WHEAT",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Seasonal Steamed Vegetables",
+     "ingredients": "seasonal vegetables, salt",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Seasonal Vegetable Board",
+     "ingredients": "seasonal roasted vegetables with olive/canola oil blend, salt, pepper",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Charred Broccolini",
+     "ingredients": "broccolini, lemon juice, lemon zest, garlic, olive/canola oil blend, salt, pepper",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Vegetable Yakisoba",
+     "ingredients": "ramen noodles ( wheat ), cabbage, carrots, onions, vegetarian oyster sauce ( soy , wheat ), A-1 steak sauce, ketchup, pickled ginger, mushrooms, mayonnaise ( egg , soy ), furikake seasoning (nori seaweed, sesame seeds, salt, sugar, korean red pepper, mushroom seasoning [ sesame , tree nuts , wheat ])",
+     "allergens": "EGG, SESAME, SOY, WHEAT",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Steamed Rice",
+     "ingredients": "white rice, salt",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Caramelized Cipollini Onions",
+     "ingredients": "Cipollini onions, vegetable base, olive/canola oil blend, brown sugar, balsamic vinegar, fresh thyme, garlic, parsley, salt, pepper",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Grilled Chicken",
+     "ingredients": "[ HALAL ] chicken, canola/olive oil blend, salt, pepper",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Grilled Vegan/Vegetarian",
+     "ingredients": "chef's choice grilled vegan OR vegetarian option",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Panini Station",
+     "ingredients": "(assorted) breads ( egg , soy , wheat ), cheeses ( milk ), deli meats, lettuce, tomatoes, and onions",
+     "allergens": "EGG, MILK, SOY, WHEAT",
+     "tags": []
+    },
+    {
+     "name": "Soup of the Day",
+     "ingredients": "chef's choice soup of the day",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Assorted Bread",
+     "ingredients": "",
+     "allergens": "SESAME, SOY, WHEAT",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Composed Salad",
+     "ingredients": "chef's choice composed salad",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Performance Bar",
+     "ingredients": "Seasonal Assortment of Fresh Vegetables, Salads, Beans, Whole Grains, Hard Boiled Eggs , Baked Chicken, Tofu, Hummus, Spinach",
+     "allergens": "",
+     "tags": []
+    },
+    {
+     "name": "Craveable Grains",
+     "ingredients": "** No Alliums: this includes garlic, onion, shallots, leeks, chives, scallions/ green onions, and any similar wild varieties, such as ramps. ** No Root vegetables/Tubers: this includes potatoes of any variety, beets, carrots, radishes, turnips, ginger, and fresh turmeric root. ** No Mushrooms/Fungi of any kind.",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Flavor Forward Legumes",
+     "ingredients": "** No Alliums: this includes garlic, onion, shallots, leeks, chives, scallions/ green onions, and any similar wild varieties, such as ramps. ** No Root vegetables/Tubers: this includes potatoes of any variety, beets, carrots, radishes, turnips, ginger, and fresh turmeric root. ** No Mushrooms/Fungi of any kind.",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Pasta Pesto",
+     "ingredients": "pasta ( wheat ), pesto sauce (basil, canola oil, parmesan cheese [ milk ], extra virgin olive oil, garlic, lemon juice concentrate, natural flavor, ascorbic acid, xanthan gum, soy lecithin, chamomile extract, rosemary extract, salt)",
+     "allergens": "MILK, SOY, WHEAT",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Pasta Marinara",
+     "ingredients": "pasta ( wheat ), marinara sauce ( soy ), canola/olive oil blend",
+     "allergens": "SOY, WHEAT",
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Penne Pasta (Gluten-Free)",
+     "ingredients": "brown rice, rice bran, water",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    }
+   ]
+  }
+ },
+ "fetched": "2026-12-31T14:59:58+00:00"
+}
