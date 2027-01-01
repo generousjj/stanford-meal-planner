@@ -2600,24 +2600,6 @@
      ]
     },
     {
-     "name": "Burger Bar",
-     "ingredients": "",
-     "allergens": "",
-     "tags": []
-    },
-    {
-     "name": "Grilled Chicken",
-     "ingredients": "[ HALAL ] chicken, canola/olive oil blend, salt, pepper",
-     "allergens": "",
-     "tags": []
-    },
-    {
-     "name": "Grilled Vegan/Vegetarian",
-     "ingredients": "chef's choice grilled vegan OR vegetarian option",
-     "allergens": "",
-     "tags": []
-    },
-    {
      "name": "Panini Station",
      "ingredients": "(assorted) breads ( egg , soy , wheat ), cheeses ( milk ), deli meats, lettuce, tomatoes, and onions",
      "allergens": "EGG, MILK, SOY, WHEAT",
@@ -2638,25 +2620,10 @@
      ]
     },
     {
-     "name": "Composed Salad",
-     "ingredients": "chef's choice composed salad",
-     "allergens": "",
+     "name": "Caesar Salad",
+     "ingredients": "lettuce, tomatoes, caesar dressing (mayonnaise, parmesan cheese, garlic, lemon juice, anchovy , red wine vinegar, dijon mustard, worcestershire sauce [vinegar, molasses, corn syrup, anchovies , salt, garlic, tamarind concentrate, cloves, natural flavorings, chili pepper extract], hot sauce, salt, pepper), parmesan cheese, croutons ( wheat flour, canola and/or sunflower oil, whey, salt, yeast, corn syrup, sugar, onion powder, parsley, paprika, turmeric)",
+     "allergens": "EGG, FISH, MILK, SOY, WHEAT",
      "tags": []
-    },
-    {
-     "name": "Performance Bar",
-     "ingredients": "Seasonal Assortment of Fresh Vegetables, Salads, Beans, Whole Grains, Hard Boiled Eggs , Baked Chicken, Tofu, Hummus, Spinach",
-     "allergens": "",
-     "tags": []
-    },
-    {
-     "name": "Craveable Grains",
-     "ingredients": "** No Alliums: this includes garlic, onion, shallots, leeks, chives, scallions/ green onions, and any similar wild varieties, such as ramps. ** No Root vegetables/Tubers: this includes potatoes of any variety, beets, carrots, radishes, turnips, ginger, and fresh turmeric root. ** No Mushrooms/Fungi of any kind.",
-     "allergens": "",
-     "tags": [
-      "gluten-free",
-      "vegan"
-     ]
     },
     {
      "name": "Flavor Forward Legumes",
@@ -2684,8 +2651,34 @@
      ]
     },
     {
-     "name": "Penne Pasta (Gluten-Free)",
-     "ingredients": "brown rice, rice bran, water",
+     "name": "Pork Chile Verde",
+     "ingredients": "pork, oil, garlic, onion tomatillo, jalapeno, cilantro, bay leaf, oregano, cumin, chicken base",
+     "allergens": "",
+     "tags": [
+      "gluten-free"
+     ]
+    },
+    {
+     "name": "Hongos Guisados Stew",
+     "ingredients": "mushroom, onion, canola olive oil, jalapeno chili, epazote herb, garlic, salt",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Frijoles Pintos",
+     "ingredients": "pinto beans, onions, garlic, salt",
+     "allergens": "",
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ]
+    },
+    {
+     "name": "Arroz Mixto Con Verduras",
+     "ingredients": "white rice, corn, green peas, onions, garlic, epazote, canola/olive oil blend, black pepper, salt",
      "allergens": "",
      "tags": [
       "gluten-free",
@@ -3127,5 +3120,5 @@
    ]
   }
  },
- "fetched": "2026-12-31T16:36:23+00:00"
+ "fetched": "2027-01-01T18:57:16+00:00"
 }

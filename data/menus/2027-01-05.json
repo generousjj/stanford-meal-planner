@@ -2584,24 +2584,6 @@
      "tags": []
     },
     {
-     "name": "Burger Bar",
-     "ingredients": "",
-     "allergens": "",
-     "tags": []
-    },
-    {
-     "name": "Grilled Chicken",
-     "ingredients": "[ HALAL ] chicken, canola/olive oil blend, salt, pepper",
-     "allergens": "",
-     "tags": []
-    },
-    {
-     "name": "Grilled Vegan/Vegetarian",
-     "ingredients": "chef's choice grilled vegan OR vegetarian option",
-     "allergens": "",
-     "tags": []
-    },
-    {
      "name": "Panini Station",
      "ingredients": "(assorted) breads ( egg , soy , wheat ), cheeses ( milk ), deli meats, lettuce, tomatoes, and onions",
      "allergens": "EGG, MILK, SOY, WHEAT",
@@ -2622,21 +2604,9 @@
      ]
     },
     {
-     "name": "Composed Salad",
-     "ingredients": "chef's choice composed salad",
-     "allergens": "",
-     "tags": []
-    },
-    {
-     "name": "Performance Bar",
-     "ingredients": "Seasonal Assortment of Fresh Vegetables, Salads, Beans, Whole Grains, Hard Boiled Eggs , Baked Chicken, Tofu, Hummus, Spinach",
-     "allergens": "",
-     "tags": []
-    },
-    {
-     "name": "Craveable Grains",
-     "ingredients": "** No Alliums: this includes garlic, onion, shallots, leeks, chives, scallions/ green onions, and any similar wild varieties, such as ramps. ** No Root vegetables/Tubers: this includes potatoes of any variety, beets, carrots, radishes, turnips, ginger, and fresh turmeric root. ** No Mushrooms/Fungi of any kind.",
-     "allergens": "",
+     "name": "Berry Kale Salad",
+     "ingredients": "kale, strawberries, dried cranberries, almonds , balsamic vinaigrette (balsamic vinegar [wine vinegar, grape juice], vegetable oil [ soybean oil, canola oil, and/or olive oil], sugar, salt, garlic, dijon mustard [vinegar, mustard seed, salt, white wine vinegar, fruit pectin, spice], xanthan gum, mustard flour, parsley, artificial flavor)",
+     "allergens": "SOY, TREENUTS",
      "tags": [
       "gluten-free",
       "vegan"
@@ -2668,11 +2638,18 @@
      ]
     },
     {
-     "name": "Penne Pasta (Gluten-Free)",
-     "ingredients": "brown rice, rice bran, water",
-     "allergens": "",
+     "name": "Quesabirria",
+     "ingredients": "oil, corn tortilla and cheese",
+     "allergens": "MILK, TRACEALLERGENS",
      "tags": [
-      "gluten-free",
+      "gluten-free"
+     ]
+    },
+    {
+     "name": "Vegan Quesabirria",
+     "ingredients": "oil, corn tortilla and VEGAN cheese",
+     "allergens": "SOY, TRACEALLERGENS",
+     "tags": [
       "vegan"
      ]
     }
@@ -3100,5 +3077,5 @@
    ]
   }
  },
- "fetched": "2026-12-31T16:36:57+00:00"
+ "fetched": "2027-01-01T18:57:52+00:00"
 }

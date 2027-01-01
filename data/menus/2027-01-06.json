@@ -2565,24 +2565,6 @@
      ]
     },
     {
-     "name": "Burger Bar",
-     "ingredients": "",
-     "allergens": "",
-     "tags": []
-    },
-    {
-     "name": "Grilled Chicken",
-     "ingredients": "[ HALAL ] chicken, canola/olive oil blend, salt, pepper",
-     "allergens": "",
-     "tags": []
-    },
-    {
-     "name": "Grilled Vegan/Vegetarian",
-     "ingredients": "chef's choice grilled vegan OR vegetarian option",
-     "allergens": "",
-     "tags": []
-    },
-    {
      "name": "Panini Station",
      "ingredients": "(assorted) breads ( egg , soy , wheat ), cheeses ( milk ), deli meats, lettuce, tomatoes, and onions",
      "allergens": "EGG, MILK, SOY, WHEAT",
@@ -2603,24 +2585,12 @@
      ]
     },
     {
-     "name": "Composed Salad",
-     "ingredients": "chef's choice composed salad",
-     "allergens": "",
-     "tags": []
-    },
-    {
-     "name": "Performance Bar",
-     "ingredients": "Seasonal Assortment of Fresh Vegetables, Salads, Beans, Whole Grains, Hard Boiled Eggs , Baked Chicken, Tofu, Hummus, Spinach",
-     "allergens": "",
-     "tags": []
-    },
-    {
-     "name": "Craveable Grains",
-     "ingredients": "** No Alliums: this includes garlic, onion, shallots, leeks, chives, scallions/ green onions, and any similar wild varieties, such as ramps. ** No Root vegetables/Tubers: this includes potatoes of any variety, beets, carrots, radishes, turnips, ginger, and fresh turmeric root. ** No Mushrooms/Fungi of any kind.",
-     "allergens": "",
+     "name": "Greek Salad",
+     "ingredients": "romaine lettuce, garbanzo beans, cucumber, cherry tomatoes, bell peppers, feta cheese, red onion, kalamata olives, oregano, salt, pepper, italian dressing ( soybean oil, distilled vinegar, high fructose corn syrup, corn syrup, salt, garlic, corn syrup solids, xanthan gum, lemon juice concentrate, spice, red bell pepper, paprika, fd&c yellow no.5, fd&c yellow No.6)",
+     "allergens": "MILK, SOY",
      "tags": [
       "gluten-free",
-      "vegan"
+      "vegetarian"
      ]
     },
     {
@@ -2649,12 +2619,28 @@
      ]
     },
     {
-     "name": "Penne Pasta (Gluten-Free)",
-     "ingredients": "brown rice, rice bran, water",
-     "allergens": "",
+     "name": "Chicken Tinga Tostada",
+     "ingredients": "[ HALAL ] chicken tinga (chicken, tinga sauce (onions, pasilla chili, tomatoes, garlic, chipotle, bell peppers), adobo mix (oregano, cumin seed, cloves, allspice, garlic, onions, ancho chili, guajillo chili, guajillo), tostada shell, refried beans (beans, salt, water [ soy ]), salsa roja (garlic, onions, jalapeno, puya chili, cilantro, lime juice, salt, beets, tomatoes), mexican crema ( milk ), avocado, canola/olive oil blend",
+     "allergens": "MILK, SOY, WHEAT",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Tostada De Tinga De Hongos",
+     "ingredients": "tostadas, mushrooms, refried beans, chipotle chiles, canola/olive oil blend, onions, garlic, tomatoes, apple cider vinegar, sugar, salt, avocados, crema mexicana, salt",
+     "allergens": "MILK, SOY",
+     "tags": [
+      "vegetarian"
+     ]
+    },
+    {
+     "name": "Frijoles Negros Refritos",
+     "ingredients": "refried black beans (vegetable soup base [contains celery, carrot], queso cheese, epazote, onions, seasoned black beans [black bean, canola/olive oil blend, salt])",
+     "allergens": "MILK",
      "tags": [
       "gluten-free",
-      "vegan"
+      "vegetarian"
      ]
     }
    ]
@@ -3094,5 +3080,5 @@
    ]
   }
  },
- "fetched": "2026-12-31T16:37:31+00:00"
+ "fetched": "2027-01-01T18:58:28+00:00"
 }
